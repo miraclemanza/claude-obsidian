@@ -23,6 +23,13 @@ Entry format: `## [YYYY-MM-DD] operation | Title`
 
 Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
+## [2026-11-29] ingest | Claude Code Projects Guide (Thai article)
+- Source: `.raw/articles/claude-code-projects-guide-2026-11-29.md` (pasted by user, no instruction attached; ingest assumed from vault convention)
+- Summary: [[claude-code-projects-guide]]
+- Pages created: [[Claude Code Projects]], [[Claude Projects Across Surfaces]], [[Claude Code]], [[Boris Cherny]]
+- Pages updated: [[index]], [[hot]], [[sources/_index]], [[concepts/_index]], [[entities/_index]]
+- Key insight: Claude Code Projects replaces manual multi-session coordination with a coordinator conversation plus cloud threads, but burns quota faster and is single-user, Pro/Max only, github.com only. All facts rest on one secondary source and are unverified against Anthropic docs.
+
 ---
 
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)

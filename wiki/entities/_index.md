@@ -25,6 +25,7 @@ All entity pages — people, organizations, products, and tools.
 ## People
 
 - [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
+- [[Boris Cherny]]: head of the Claude Code team per one source; attributed claims only (seed)
 
 ---
 
@@ -36,7 +37,7 @@ All entity pages — people, organizations, products, and tools.
 
 ## Products & Tools
 
-<!-- Add tool and product pages here -->
+- [[Claude Code]]: Anthropic's agentic coding tool; surfaces, session types, Remote Control (seed)
 
 ---
 
