@@ -24,6 +24,44 @@
       ],
       "full_text_sha256": "aa1396e5e026c0c923753741b6ed0baa4ac2424d98919788c6795f3f6e0004ed",
       "full_text": "private:miraclemanza/claude-obsidian-raw/articles/claude-code-projects-guide-2026-11-29.md"
+    },
+    ".raw/articles/ZC1paXzt9Co-youtube-short-2026-12-02.md": {
+      "hash": "91e4b303166a5a346a27601456dbf677503e9ed8b23983bbec9a2d4519d88579",
+      "hash_algo": "sha256",
+      "ingested_at": "2026-12-02",
+      "pages_created": [
+        "wiki/sources/ai-cross-review-claude-codex.md",
+        "wiki/concepts/Cross-Model Review.md",
+        "wiki/entities/codex-plugin-cc.md",
+        "wiki/entities/iampoom.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md",
+        "wiki/sources/_index.md",
+        "wiki/concepts/_index.md",
+        "wiki/entities/_index.md"
+      ]
+    },
+    ".raw/articles/ai-cross-review-claude-codex-2026-12-02.md": {
+      "hash": "e2c9a3a4d07e2dce2a9186fa4f5b156c719ddb08ec474cbf98040533ac870729",
+      "hash_algo": "sha256",
+      "ingested_at": "2026-12-02",
+      "pages_created": [
+        "wiki/sources/ai-cross-review-claude-codex.md",
+        "wiki/concepts/Cross-Model Review.md",
+        "wiki/entities/codex-plugin-cc.md",
+        "wiki/entities/iampoom.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md",
+        "wiki/sources/_index.md",
+        "wiki/concepts/_index.md",
+        "wiki/entities/_index.md"
+      ]
     }
   },
   "address_map": {
@@ -32,6 +70,10 @@
     "wiki/concepts/Claude Code Projects.md": "c-000004",
     "wiki/comparisons/Claude Projects Across Surfaces.md": "c-000005",
     "wiki/entities/Claude Code.md": "c-000006",
-    "wiki/entities/Boris Cherny.md": "c-000007"
+    "wiki/entities/Boris Cherny.md": "c-000007",
+    "wiki/sources/ai-cross-review-claude-codex.md": "c-000008",
+    "wiki/concepts/Cross-Model Review.md": "c-000009",
+    "wiki/entities/codex-plugin-cc.md": "c-000010",
+    "wiki/entities/iampoom.md": "c-000011"
   }
 }

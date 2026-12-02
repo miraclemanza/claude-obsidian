@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-11-29T00:00:00
+updated: 2026-12-02T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-02: Ingested a Thai YouTube Short plus its blog post by iampoom on cross-model review (Claude produces, Codex reviews read-only, one re-check, human decides only what remains). New pages: [[ai-cross-review-claude-codex]] (source, c-000008), [[Cross-Model Review]] (concept, c-000009), [[codex-plugin-cc]] (entity, c-000010), [[iampoom]] (entity, c-000011). Caveats filed: evidence is anecdotal, the two cited arXiv papers are unverified here. Open idea, not implemented: optional cross-model review step in wiki-ingest and wiki-lint.
 
 2026-11-29: Ingested a pasted Thai article on Claude Code Projects (beta, opened 2026-09-17 per the article). New pages: [[claude-code-projects-guide]] (source, confidence medium), [[Claude Code Projects]] (concept), [[Claude Projects Across Surfaces]] (comparison), [[Claude Code]] and [[Boris Cherny]] (seed entities). Addresses c-000003 to c-000007 allocated; counter now 8. All facts unverified against Anthropic docs (single secondary source). No instruction accompanied the paste, so ingest was assumed. Work is on branch `claude/code-projects-guide-5aewyt`.
 
