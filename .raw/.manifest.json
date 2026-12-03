@@ -66,6 +66,25 @@
       ],
       "full_text_sha256": "e2c9a3a4d07e2dce2a9186fa4f5b156c719ddb08ec474cbf98040533ac870729",
       "full_text": "private:miraclemanza/claude-obsidian-raw/articles/ai-cross-review-claude-codex-2026-12-02.md"
+    },
+    ".raw/articles/orca-bots-token-savings-2026-12-03.md": {
+      "hash": "e55f095240548ff78af0f5bd626b2dc31ba4fe65139a6c168ddee304f97bbcb7",
+      "ingested_at": "2026-12-03",
+      "pages_created": [
+        "wiki/sources/orca-bots-token-savings.md",
+        "wiki/concepts/Agent Harness Token Overhead.md",
+        "wiki/concepts/Prompt Cache TTL.md",
+        "wiki/entities/Orca.md",
+        "wiki/entities/OMP.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/hot.md",
+        "wiki/log.md",
+        "wiki/concepts/_index.md",
+        "wiki/entities/_index.md",
+        "wiki/sources/_index.md"
+      ]
     }
   },
   "address_map": {
@@ -78,6 +97,11 @@
     "wiki/sources/ai-cross-review-claude-codex.md": "c-000008",
     "wiki/concepts/Cross-Model Review.md": "c-000009",
     "wiki/entities/codex-plugin-cc.md": "c-000010",
-    "wiki/entities/iampoom.md": "c-000011"
+    "wiki/entities/iampoom.md": "c-000011",
+    "wiki/sources/orca-bots-token-savings.md": "c-000012",
+    "wiki/concepts/Agent Harness Token Overhead.md": "c-000013",
+    "wiki/concepts/Prompt Cache TTL.md": "c-000014",
+    "wiki/entities/Orca.md": "c-000015",
+    "wiki/entities/OMP.md": "c-000016"
   }
 }

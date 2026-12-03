@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-12-02T00:00:00
+updated: 2026-12-03T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-03: Ingested a pasted Thai social post on Orca, harness token overhead and prompt cache TTL. Source `[[orca-bots-token-savings]]` (confidence: low, single anonymous author, one benchmark run, ToS claims unverified). New pages: `[[Agent Harness Token Overhead]]`, `[[Prompt Cache TTL]]`, `[[Orca]]`, `[[OMP]]` (addresses c-000012 to c-000016, counter now 17). Reported figures: first request 28.9K (Orca Chat UI) vs 70.7K (Claude Desktop); cost $0.96 vs $1.45; cache lifetime 60 min subscription, 5 min API key or sub-agent. Not verified against Anthropic docs. Branch `claude/orca-bots-token-savings-8avmam`.
 
 2026-12-02: Ingested a Thai YouTube Short plus its blog post by iampoom on cross-model review (Claude produces, Codex reviews read-only, one re-check, human decides only what remains). New pages: [[ai-cross-review-claude-codex]] (source, c-000008), [[Cross-Model Review]] (concept, c-000009), [[codex-plugin-cc]] (entity, c-000010), [[iampoom]] (entity, c-000011). Caveats filed: evidence is anecdotal, the two cited arXiv papers are unverified here. Open idea, not implemented: optional cross-model review step in wiki-ingest and wiki-lint.
 
@@ -75,6 +77,7 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Active Threads
 
+- Orca/harness-cost source is seed-level. To firm up: read Anthropic docs on prompt caching TTL and the Agents SDK / ToS, then reconcile with [[Prompt Cache TTL]] and [[OMP]]. Author's unpublished full report may add numbers.
 - DragonScale Mechanism 4 shipped in Phase 4 as an opt-in Topic Selection mode in `skills/autoresearch/`. All four DragonScale mechanisms are now shipped and feature-gated.
 - v1.6.0 not yet pushed to GitHub (local commits only, no git tag created). User controls push and tag timing.
 - CLAUDE.md has one pre-existing uncommitted change ("Release Blog Post" section) that predates this session.

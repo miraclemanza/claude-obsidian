@@ -2,6 +2,7 @@
 type: meta
 title: "Entities Index"
 updated: 2026-12-02
+updated: 2026-12-03
 tags:
   - meta
   - index
@@ -40,6 +41,10 @@ All entity pages — people, organizations, products, and tools.
 
 - [[Claude Code]]: Anthropic's agentic coding tool; surfaces, session types, Remote Control (seed)
 - [[codex-plugin-cc]] — OpenAI's official Codex plugin for Claude Code: read-only review, adversarial review, rescue, optional review gate
+- [[Orca]]: agent-session orchestrator with Terminal and Chat UI (Agents SDK) modes (seed)
+- [[OMP]]: alternative Claude-compatible harness using OAuth; ToS claim unverified (seed)
+
+<!-- Add tool and product pages here -->
 
 ---
 
