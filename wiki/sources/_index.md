@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Sources Index"
-updated: 2026-04-07
+updated: 2026-12-03
 tags:
   - meta
   - index
@@ -28,6 +28,8 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 ---
 
 ## Articles
+
+- [[orca-bots-token-savings]]: 2026-12-03 | Thai social post on Orca, harness token overhead and prompt cache TTL | 4 pages created (confidence: low)
 
 <!-- Add article source pages here -->
 

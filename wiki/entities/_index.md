@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Entities Index"
-updated: 2026-04-07
+updated: 2026-12-03
 tags:
   - meta
   - index
@@ -35,6 +35,9 @@ All entity pages — people, organizations, products, and tools.
 ---
 
 ## Products & Tools
+
+- [[Orca]]: agent-session orchestrator with Terminal and Chat UI (Agents SDK) modes (seed)
+- [[OMP]]: alternative Claude-compatible harness using OAuth; ToS claim unverified (seed)
 
 <!-- Add tool and product pages here -->
 
