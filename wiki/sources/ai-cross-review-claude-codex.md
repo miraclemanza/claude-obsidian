@@ -1,7 +1,7 @@
 ---
 type: source
 title: "AI Cross-Review: Claude Works, Codex Reviews (iampoom)"
-address: c-000003
+address: c-000008
 created: 2026-12-02
 updated: 2026-12-02
 tags:

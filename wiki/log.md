@@ -31,7 +31,7 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 - Summary: [[ai-cross-review-claude-codex]]
 - Pages created: [[ai-cross-review-claude-codex]], [[Cross-Model Review]], [[codex-plugin-cc]], [[iampoom]]
 - Pages updated: [[index]], [[hot]], [[sources/_index]], [[concepts/_index]], [[entities/_index]]
-- Addresses: c-000003 to c-000006 allocated
+- Addresses: c-000008 to c-000011 allocated
 - Key insight: A different-vendor reviewer in a bounded loop (one re-check) is proposed as a gate before paid, public, or shared-knowledge steps. Evidence is the author's experience; the two papers the source cites are unverified here and do not measure cross-vendor benefit.
 
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)

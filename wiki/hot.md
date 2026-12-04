@@ -20,7 +20,7 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
 
-2026-12-02: Ingested a Thai YouTube Short plus its blog post by iampoom on cross-model review (Claude produces, Codex reviews read-only, one re-check, human decides only what remains). New pages: [[ai-cross-review-claude-codex]] (source, c-000003), [[Cross-Model Review]] (concept, c-000004), [[codex-plugin-cc]] (entity, c-000005), [[iampoom]] (entity, c-000006). Caveats filed: evidence is anecdotal, the two cited arXiv papers are unverified here. Open idea, not implemented: optional cross-model review step in wiki-ingest and wiki-lint.
+2026-12-02: Ingested a Thai YouTube Short plus its blog post by iampoom on cross-model review (Claude produces, Codex reviews read-only, one re-check, human decides only what remains). New pages: [[ai-cross-review-claude-codex]] (source, c-000008), [[Cross-Model Review]] (concept, c-000009), [[codex-plugin-cc]] (entity, c-000010), [[iampoom]] (entity, c-000011). Caveats filed: evidence is anecdotal, the two cited arXiv papers are unverified here. Open idea, not implemented: optional cross-model review step in wiki-ingest and wiki-lint.
 
 2026-04-24 (late night): v1.6.0 public release notes shipped. `docs/releases/v1.6.0.md` (Karpathy-style, 346 lines) establishes the release-notes convention. Three original SVGs at `wiki/meta/dragonscale-{mechanism-overview,6-test-flow,frontier-graph}.svg` carry the visual load; Wikipedia dragon curve referenced by text link only (no binary vendoring). R4 codex verifier ACCEPT WITH FIXES, 3 wording fixes applied. User runs `gh release create v1.6.0 --notes-file docs/releases/v1.6.0.md` when ready. Commits `85515bb` (docs), plus wiki/meta/ auto-commits for SVGs.
 

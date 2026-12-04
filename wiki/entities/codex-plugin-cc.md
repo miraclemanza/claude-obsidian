@@ -1,7 +1,7 @@
 ---
 type: entity
 title: "openai/codex-plugin-cc"
-address: c-000005
+address: c-000010
 created: 2026-12-02
 updated: 2026-12-02
 tags:

@@ -48,9 +48,9 @@
   },
   "address_map": {
     "wiki/concepts/DragonScale Memory.md": "c-000001",
-    "wiki/sources/ai-cross-review-claude-codex.md": "c-000003",
-    "wiki/concepts/Cross-Model Review.md": "c-000004",
-    "wiki/entities/codex-plugin-cc.md": "c-000005",
-    "wiki/entities/iampoom.md": "c-000006"
+    "wiki/sources/ai-cross-review-claude-codex.md": "c-000008",
+    "wiki/concepts/Cross-Model Review.md": "c-000009",
+    "wiki/entities/codex-plugin-cc.md": "c-000010",
+    "wiki/entities/iampoom.md": "c-000011"
   }
 }
