@@ -26,6 +26,7 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 ---
 
 ## [2026-12-04] ingest | Harness Memory (peesamac post + official docs check)
+- Addresses: c-000017 to c-000019 (assigned at merge time; the original ingest skipped address allocation)
 - Type: article ingest with fact-check
 - Source: `.raw/articles/harness-memory-peesamac-post-2026-12-04.md`
 - Pages created: [[harness-memory-peesamac-post]], [[Harness Memory]], [[HarnessRouter]]

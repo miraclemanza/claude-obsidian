@@ -13,6 +13,7 @@ related:
   - "[[HarnessRouter]]"
   - "[[DragonScale Memory]]"
 raw_file: ".raw/articles/harness-memory-peesamac-post-2026-12-04.md"
+address: c-000017
 ---
 
 # Source: Harness Memory (peesamac post + official docs check)

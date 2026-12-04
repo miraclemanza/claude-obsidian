@@ -24,6 +24,9 @@
     }
   },
   "address_map": {
-    "wiki/concepts/DragonScale Memory.md": "c-000001"
+    "wiki/concepts/DragonScale Memory.md": "c-000001",
+    "wiki/sources/harness-memory-peesamac-post.md": "c-000017",
+    "wiki/concepts/Harness Memory.md": "c-000018",
+    "wiki/entities/HarnessRouter.md": "c-000019"
   }
 }
