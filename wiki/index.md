@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-11-29 | Total pages: 39 | Sources ingested: 3
+Last updated: 2026-11-29 | Total pages: 51 | Sources ingested: 3
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
