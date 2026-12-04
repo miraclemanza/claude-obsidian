@@ -106,6 +106,25 @@
       ],
       "full_text_sha256": "c7cc5cbacd08e7bf030124919142256946f8d4f39aa6f052eafabccc7f5b80cf",
       "full_text": "private:miraclemanza/claude-obsidian-raw/articles/harness-memory-peesamac-post-2026-12-04.md"
+    },
+    ".raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md": {
+      "hash": "56be856e5419c70fd6e2b5dba67b012a59acee4b3fde31a1f7ae2c401dc550ff",
+      "ingested_at": "2026-12-04",
+      "pages_created": [
+        "wiki/sources/Andrew Ng CS329Z Fireside Chat (Thai summary).md",
+        "wiki/entities/Andrew Ng.md",
+        "wiki/concepts/Cognitive Offloading.md",
+        "wiki/concepts/Verifiable vs Judgment Tasks.md",
+        "wiki/concepts/Eval-Driven Agent Development.md"
+      ],
+      "pages_updated": [
+        "wiki/index.md",
+        "wiki/concepts/_index.md",
+        "wiki/entities/_index.md",
+        "wiki/sources/_index.md",
+        "wiki/hot.md",
+        "wiki/log.md"
+      ]
     }
   },
   "address_map": {
@@ -123,6 +142,11 @@
     "wiki/concepts/Agent Harness Token Overhead.md": "c-000013",
     "wiki/concepts/Prompt Cache TTL.md": "c-000014",
     "wiki/entities/Orca.md": "c-000015",
-    "wiki/entities/OMP.md": "c-000016"
+    "wiki/entities/OMP.md": "c-000016",
+    "wiki/sources/Andrew Ng CS329Z Fireside Chat (Thai summary).md": "c-000017",
+    "wiki/entities/Andrew Ng.md": "c-000018",
+    "wiki/concepts/Cognitive Offloading.md": "c-000019",
+    "wiki/concepts/Verifiable vs Judgment Tasks.md": "c-000020",
+    "wiki/concepts/Eval-Driven Agent Development.md": "c-000021"
   }
 }

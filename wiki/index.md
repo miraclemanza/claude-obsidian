@@ -3,6 +3,7 @@ type: meta
 title: "Wiki Index"
 updated: 2026-12-02
 updated: 2026-12-03
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -24,7 +25,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-12-04 | Total pages: 51 | Sources ingested: 6
+Last updated: 2026-12-04 | Total pages: 56 | Sources ingested: 7
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -50,6 +51,9 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Agent Harness Token Overhead]]: per-request base payload that makes harness choice change cost for the same model (status: seed)
 - [[Prompt Cache TTL]]: provider prompt cache lifetime (subscription vs API vs sub-agent, as reported) and what invalidates it (status: seed)
 - [[Harness Memory]]: long-term memory layer for HarnessRouter agents; pluggable engines (Mem0, Graphiti, Hindsight, ReMe), shared across harnesses (status: developing)
+- [[Cognitive Offloading]]: handing the thinking to AI raises assisted performance and lowers unassisted performance; PNAS 2025 evidence verified (status: developing)
+- [[Verifiable vs Judgment Tasks]]: Andrew Ng's jagged-intelligence framing; AI improves fast where output is checkable, slowly where judgment is needed (status: developing)
+- [[Eval-Driven Agent Development]]: quick-and-dirty to 80%, then golden sets, evals and regression tests to reach production (status: developing)
 
 ---
 
@@ -70,6 +74,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[codex-plugin-cc]] — OpenAI's official Codex plugin for Claude Code; read-only review, adversarial review, optional review gate (status: current)
 - [[iampoom]] — Thai-language AI tips creator; author of the Claude/Codex cross-review video and post (status: current)
 - [[HarnessRouter]]: one API in front of Codex, Claude Code, Hermes and other agent harnesses; Apache-2.0 Community Edition (status: current)
+- [[Andrew Ng]]: founder of DeepLearning.AI, co-founder of Coursera; positions on AI and learning, agents, coding (status: seed)
 
 ---
 
@@ -80,6 +85,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[ai-cross-review-claude-codex]] — 2026-12-02 | YouTube Short + blog post (Thai) | 3 wiki pages created
 - [[orca-bots-token-savings]]: 2026-12-03 | Thai social post, harness token overhead and cache TTL | 4 pages created (confidence: low)
 - [[harness-memory-peesamac-post]]: 2026-12-04 | Thai social post cross-checked against official docs | 2 wiki pages created
+- [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]: 2026-12-04 | Thai secondhand summary of a Stanford CS329Z talk | 5 wiki pages created
 
 ---
 

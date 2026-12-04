@@ -32,6 +32,15 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 - Key finding: post is accurate on mechanism and engines; memory pricing is per operation (0.0019 USD), not per data size per hour; Product Hunt rank and comment-derived limitations unverified
 - Not done: live trial. Docker daemon unavailable in the cloud session; needs the user's machine and a provider API key
 
+## [2026-12-04] ingest | Andrew Ng CS329Z Fireside Chat (Thai summary)
+- Source: `.raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md` (pasted by user; original URL and author not recorded)
+- Summary: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]
+- Pages created: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]] (c-000017), [[Andrew Ng]] (c-000018), [[Cognitive Offloading]] (c-000019), [[Verifiable vs Judgment Tasks]] (c-000020), [[Eval-Driven Agent Development]] (c-000021)
+- Pages updated: [[index]], [[concepts/_index]], [[entities/_index]], [[sources/_index]], [[hot]]
+- Verification: the UPenn study was checked against PubMed (PMID 40560616, doi 10.1073/pnas.2422633122). The 17% figure is correct for the unguarded arm only; the guarded tutor arm largely mitigated the harm, which the summary omits. No other claim in the source was checked against the talk.
+- Contradictions: none with existing pages.
+- Key insight: the learning harm is a property of unguarded chatbot design, not of AI in learning as such.
+
 ## [2026-12-03] ingest | Orca, Bots and Token Savings (Thai social post)
 - Source: `.raw/articles/orca-bots-token-savings-2026-12-03.md`
 - Summary: [[orca-bots-token-savings]]

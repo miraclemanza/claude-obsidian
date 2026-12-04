@@ -3,6 +3,7 @@ type: meta
 title: "Entities Index"
 updated: 2026-12-02
 updated: 2026-12-03
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -28,6 +29,7 @@ All entity pages — people, organizations, products, and tools.
 - [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
 - [[Boris Cherny]]: head of the Claude Code team per one source; attributed claims only (seed)
 - [[iampoom]] — Thai-language AI tips creator (YouTube + blog); author of the Claude/Codex cross-review source
+- [[Andrew Ng]]: founder of DeepLearning.AI, co-founder of Coursera
 
 ---
 

@@ -3,6 +3,7 @@ type: meta
 title: "Concepts Index"
 updated: 2026-12-02
 updated: 2026-12-03
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -48,6 +49,14 @@ All concept pages — ideas, patterns, and frameworks extracted from sources.
 - [[Agent Harness Token Overhead]]: fixed per-request payload that makes the same model cost different amounts across harnesses (seed, single low-confidence source)
 - [[Prompt Cache TTL]]: provider-side prompt cache lifetime and what breaks it (seed, values unverified)
 - [[Harness Memory]]: managed long-term memory for HarnessRouter agents, shared across harnesses (developing)
+
+---
+
+## AI Use, Learning and Agents
+
+- [[Cognitive Offloading]]: why unguarded chatbot use harms learning (developing)
+- [[Verifiable vs Judgment Tasks]]: jagged intelligence framing (developing)
+- [[Eval-Driven Agent Development]]: getting agents past the 80% ceiling (developing)
 
 ---
 

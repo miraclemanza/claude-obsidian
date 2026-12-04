@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-12-04T11:00:00
+updated: 2026-12-04T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-04: Ingested [[Andrew Ng CS329Z Fireside Chat (Thai summary)]], the first non-plugin topic in this vault (AI use, learning, agents). Five pages created: source, [[Andrew Ng]], [[Cognitive Offloading]], [[Verifiable vs Judgment Tasks]], [[Eval-Driven Agent Development]]. Source is a secondhand Thai summary (confidence medium); only the UPenn study was verified (Bastani et al., PNAS 2025, PMID 40560616): +48% practice and -17% exam for unguarded GPT Base, harm largely mitigated in the guarded GPT Tutor arm. Address counter now at 22 (c-000017 to c-000021 assigned).
 
 2026-12-04: Ingested a Thai social post on [[Harness Memory]] (long-term memory for [[HarnessRouter]] agents) and checked it against the vendor's product page, docs, pricing page, GitHub README and Product Hunt. Mechanism and engine list confirmed. Pricing claim contradicted (docs: 0.0019 USD per memory operation, storage included). Rank and comment-derived gaps unverified. It serves agents hosted inside HarnessRouter, not a standalone local CLI; this vault remains the cross-agent memory for local sessions. No live trial yet (needs Docker + provider key on the user's machine).
 
