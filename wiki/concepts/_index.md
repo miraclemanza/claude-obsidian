@@ -37,6 +37,7 @@ All concept pages — ideas, patterns, and frameworks extracted from sources.
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object (developing)
 - [[Source-First Synthesis]]: provenance discipline for LLM wiki layers (developing)
 - [[Query-Time Retrieval]]: query synthesis with citations, complementary to Obsidian search (developing)
+- [[Claude Code Projects]]: beta coordinator-plus-threads project model for Claude Code; components, setup, quota, limits (developing, single unverified source)
 - [[Cross-Model Review]]: producer model plus a different-vendor reviewer in a bounded loop; gate before paid, public or shared-knowledge steps (developing)
 
 ---
