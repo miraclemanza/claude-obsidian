@@ -29,6 +29,8 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ## Articles
 
+- [[harness-memory-peesamac-post]]: 2026-12-04, Harness Memory post with claim check against official docs
+
 <!-- Add article source pages here -->
 
 ---

@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-04-24T13:10:00
+updated: 2026-12-04T11:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-04: Ingested a Thai social post on [[Harness Memory]] (long-term memory for [[HarnessRouter]] agents) and checked it against the vendor's product page, docs, pricing page, GitHub README and Product Hunt. Mechanism and engine list confirmed. Pricing claim contradicted (docs: 0.0019 USD per memory operation, storage included). Rank and comment-derived gaps unverified. It serves agents hosted inside HarnessRouter, not a standalone local CLI; this vault remains the cross-agent memory for local sessions. No live trial yet (needs Docker + provider key on the user's machine).
 
 2026-04-24 (late night): v1.6.0 public release notes shipped. `docs/releases/v1.6.0.md` (Karpathy-style, 346 lines) establishes the release-notes convention. Three original SVGs at `wiki/meta/dragonscale-{mechanism-overview,6-test-flow,frontier-graph}.svg` carry the visual load; Wikipedia dragon curve referenced by text link only (no binary vendoring). R4 codex verifier ACCEPT WITH FIXES, 3 wording fixes applied. User runs `gh release create v1.6.0 --notes-file docs/releases/v1.6.0.md` when ready. Commits `85515bb` (docs), plus wiki/meta/ auto-commits for SVGs.
 

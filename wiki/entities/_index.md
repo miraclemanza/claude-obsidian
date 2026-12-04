@@ -36,6 +36,8 @@ All entity pages — people, organizations, products, and tools.
 
 ## Products & Tools
 
+- [[HarnessRouter]]: unified API gateway for agent harnesses; hosts [[Harness Memory]]
+
 <!-- Add tool and product pages here -->
 
 ---

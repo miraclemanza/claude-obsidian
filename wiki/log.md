@@ -25,6 +25,14 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
 ---
 
+## [2026-12-04] ingest | Harness Memory (peesamac post + official docs check)
+- Type: article ingest with fact-check
+- Source: `.raw/articles/harness-memory-peesamac-post-2026-12-04.md`
+- Pages created: [[harness-memory-peesamac-post]], [[Harness Memory]], [[HarnessRouter]]
+- Pages updated: [[index]], [[entities/_index]], [[sources/_index]], [[concepts/_index]], [[hot]]
+- Key finding: post is accurate on mechanism and engines; memory pricing is per operation (0.0019 USD), not per data size per hour; Product Hunt rank and comment-derived limitations unverified
+- Not done: live trial. Docker daemon unavailable in the cloud session; needs the user's machine and a provider API key
+
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)
 - Type: release doc + visual assets
 - Locations (new): `docs/releases/v1.6.0.md` (346 lines, 6 sections, Karpathy-style prose), `wiki/meta/dragonscale-mechanism-overview.svg` (4-mechanism diagram with shared .vault-meta/ gate), `wiki/meta/dragonscale-6-test-flow.svg` (validation timeline), `wiki/meta/dragonscale-frontier-graph.svg` (M4 candidate + 3 filed pages)
