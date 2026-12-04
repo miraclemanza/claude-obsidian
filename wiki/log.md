@@ -28,7 +28,7 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 ## [2026-12-03] ingest | Orca, Bots and Token Savings (Thai social post)
 - Source: `.raw/articles/orca-bots-token-savings-2026-12-03.md`
 - Summary: [[orca-bots-token-savings]]
-- Pages created: [[orca-bots-token-savings]] (c-000003), [[Agent Harness Token Overhead]] (c-000004), [[Prompt Cache TTL]] (c-000005), [[Orca]] (c-000006), [[OMP]] (c-000007)
+- Pages created: [[orca-bots-token-savings]] (c-000012), [[Agent Harness Token Overhead]] (c-000013), [[Prompt Cache TTL]] (c-000014), [[Orca]] (c-000015), [[OMP]] (c-000016)
 - Pages updated: [[index]], [[hot]], [[concepts/_index]], [[entities/_index]], [[sources/_index]]
 - Key insight: one practitioner reports that harness choice changes cost for the same model mainly through a fixed per-request payload (28.9K to 70.7K first request, $0.96 to $1.45), and that prompt cache lifetime differs by access path. Single run, unverified.
 - Contradictions: none found against existing pages. The Thai paste had no byline, date or URL; confidence set to low. Post says 9 prompts but labels the last request "Prompt 10"; flagged on the source page. Existing [[Hot Cache]] is unrelated to provider prompt caching; disambiguation note added on [[Prompt Cache TTL]].

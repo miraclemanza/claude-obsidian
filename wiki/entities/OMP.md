@@ -1,7 +1,7 @@
 ---
 type: entity
 title: "OMP"
-address: c-000007
+address: c-000016
 entity_type: product
 role: "Alternative agent harness that connects to a Claude Subscription via OAuth"
 first_mentioned: "[[orca-bots-token-savings]]"

@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Orca, Bots and Token Savings (Thai social post)"
-address: c-000003
+address: c-000012
 created: 2026-12-03
 updated: 2026-12-03
 tags:
