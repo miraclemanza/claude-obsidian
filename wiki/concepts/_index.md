@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Concepts Index"
-updated: 2026-04-07
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -37,6 +37,14 @@ All concept pages — ideas, patterns, and frameworks extracted from sources.
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object (developing)
 - [[Source-First Synthesis]]: provenance discipline for LLM wiki layers (developing)
 - [[Query-Time Retrieval]]: query synthesis with citations, complementary to Obsidian search (developing)
+
+---
+
+## AI Use, Learning and Agents
+
+- [[Cognitive Offloading]]: why unguarded chatbot use harms learning (developing)
+- [[Verifiable vs Judgment Tasks]]: jagged intelligence framing (developing)
+- [[Eval-Driven Agent Development]]: getting agents past the 80% ceiling (developing)
 
 ---
 

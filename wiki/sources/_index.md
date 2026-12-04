@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Sources Index"
-updated: 2026-04-07
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -24,6 +24,7 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ## Transcripts
 
+- [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]: 2026-12-04, Thai secondhand summary, confidence medium
 
 ---
 

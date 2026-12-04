@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Wiki Index"
-updated: 2026-04-07
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
+Last updated: 2026-12-04 | Total pages: 39 | Sources ingested: 3
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -44,6 +44,9 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object, distinct from ephemeral chat turns (status: developing)
 - [[Source-First Synthesis]]: provenance discipline; raw sources stay immutable while the wiki layer is synthesized and cited (status: developing)
 - [[Query-Time Retrieval]]: wiki query path synthesizes with citations; complementary to Obsidian's in-vault search (status: developing)
+- [[Cognitive Offloading]]: handing the thinking to AI raises assisted performance and lowers unassisted performance; PNAS 2025 evidence verified (status: developing)
+- [[Verifiable vs Judgment Tasks]]: Andrew Ng's jagged-intelligence framing; AI improves fast where output is checkable, slowly where judgment is needed (status: developing)
+- [[Eval-Driven Agent Development]]: quick-and-dirty to 80%, then golden sets, evals and regression tests to reach production (status: developing)
 
 ---
 
@@ -57,12 +60,14 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[kepano-obsidian-skills]] — official skills from Obsidian creator; defuddle, obsidian-bases (status: current)
 - [[Claudian-YishenTu]] — native Obsidian plugin embedding Claude Code; plan mode, @mention (status: current)
 - [[Claude SEO]] — Tier 4 Claude Code skill for SEO analysis; 23 skills, 17 agents, 30 scripts at v1.9.0 (status: evergreen)
+- [[Andrew Ng]]: founder of DeepLearning.AI, co-founder of Coursera; positions on AI and learning, agents, coding (status: seed)
 
 ---
 
 ## Sources
 
 - [[claude-obsidian-ecosystem-research]] — 2026-04-08 | web research across 16+ repos | 8 wiki pages created
+- [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]: 2026-12-04 | Thai secondhand summary of a Stanford CS329Z talk | 5 wiki pages created
 
 ---
 

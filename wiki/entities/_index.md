@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Entities Index"
-updated: 2026-04-07
+updated: 2026-12-04
 tags:
   - meta
   - index
@@ -25,6 +25,7 @@ All entity pages — people, organizations, products, and tools.
 ## People
 
 - [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
+- [[Andrew Ng]]: founder of DeepLearning.AI, co-founder of Coursera
 
 ---
 

@@ -25,6 +25,15 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 
 ---
 
+## [2026-12-04] ingest | Andrew Ng CS329Z Fireside Chat (Thai summary)
+- Source: `.raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md` (pasted by user; original URL and author not recorded)
+- Summary: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]
+- Pages created: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]] (c-000003), [[Andrew Ng]] (c-000004), [[Cognitive Offloading]] (c-000005), [[Verifiable vs Judgment Tasks]] (c-000006), [[Eval-Driven Agent Development]] (c-000007)
+- Pages updated: [[index]], [[concepts/_index]], [[entities/_index]], [[sources/_index]], [[hot]]
+- Verification: the UPenn study was checked against PubMed (PMID 40560616, doi 10.1073/pnas.2422633122). The 17% figure is correct for the unguarded arm only; the guarded tutor arm largely mitigated the harm, which the summary omits. No other claim in the source was checked against the talk.
+- Contradictions: none with existing pages.
+- Key insight: the learning harm is a property of unguarded chatbot design, not of AI in learning as such.
+
 ## [2026-04-24] save | v1.6.0 public release notes (Teams, Karpathy-style)
 - Type: release doc + visual assets
 - Locations (new): `docs/releases/v1.6.0.md` (346 lines, 6 sections, Karpathy-style prose), `wiki/meta/dragonscale-mechanism-overview.svg` (4-mechanism diagram with shared .vault-meta/ gate), `wiki/meta/dragonscale-6-test-flow.svg` (validation timeline), `wiki/meta/dragonscale-frontier-graph.svg` (M4 candidate + 3 filed pages)
