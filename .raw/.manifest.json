@@ -26,7 +26,7 @@
       "full_text": "private:miraclemanza/claude-obsidian-raw/articles/claude-code-projects-guide-2026-11-29.md"
     },
     ".raw/articles/ZC1paXzt9Co-youtube-short-2026-12-02.md": {
-      "hash": "91e4b303166a5a346a27601456dbf677503e9ed8b23983bbec9a2d4519d88579",
+      "hash": "d1de1db923ebeb2f544f5f3d9c1cb303fe514a27fcc7ff8de0a626d52c9a15ef",
       "hash_algo": "sha256",
       "ingested_at": "2026-12-02",
       "pages_created": [
@@ -42,10 +42,12 @@
         "wiki/sources/_index.md",
         "wiki/concepts/_index.md",
         "wiki/entities/_index.md"
-      ]
+      ],
+      "full_text_sha256": "91e4b303166a5a346a27601456dbf677503e9ed8b23983bbec9a2d4519d88579",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/ZC1paXzt9Co-youtube-short-2026-12-02.md"
     },
     ".raw/articles/ai-cross-review-claude-codex-2026-12-02.md": {
-      "hash": "e2c9a3a4d07e2dce2a9186fa4f5b156c719ddb08ec474cbf98040533ac870729",
+      "hash": "d5cb4b57190debca90bf04b103d8929610fb79782ff5d44d9b93f0a90ff2cc24",
       "hash_algo": "sha256",
       "ingested_at": "2026-12-02",
       "pages_created": [
@@ -61,7 +63,9 @@
         "wiki/sources/_index.md",
         "wiki/concepts/_index.md",
         "wiki/entities/_index.md"
-      ]
+      ],
+      "full_text_sha256": "e2c9a3a4d07e2dce2a9186fa4f5b156c719ddb08ec474cbf98040533ac870729",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/ai-cross-review-claude-codex-2026-12-02.md"
     }
   },
   "address_map": {
