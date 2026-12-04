@@ -4,7 +4,7 @@
   "description": "Ingest delta tracker and address map for the claude-obsidian vault. Do not hand-edit; wiki-ingest maintains this.",
   "sources": {
     ".raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md": {
-      "hash": "56be856e5419c70fd6e2b5dba67b012a59acee4b3fde31a1f7ae2c401dc550ff",
+      "hash": "e67fa84672b6bb4b8a3973856a0568d0aa10d7063b68c6001ece15f001f0b270",
       "ingested_at": "2026-12-04",
       "pages_created": [
         "wiki/sources/Andrew Ng CS329Z Fireside Chat (Thai summary).md",
@@ -20,7 +20,9 @@
         "wiki/sources/_index.md",
         "wiki/hot.md",
         "wiki/log.md"
-      ]
+      ],
+      "full_text_sha256": "56be856e5419c70fd6e2b5dba67b012a59acee4b3fde31a1f7ae2c401dc550ff",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md"
     }
   },
   "address_map": {
