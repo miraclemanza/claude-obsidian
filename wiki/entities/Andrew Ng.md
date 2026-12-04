@@ -1,7 +1,7 @@
 ---
 type: entity
 title: "Andrew Ng"
-address: c-000004
+address: c-000021
 entity_type: person
 role: "AI researcher, educator, founder"
 first_mentioned: "[[Andrew Ng CS329Z Fireside Chat (Thai summary)]]"

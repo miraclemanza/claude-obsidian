@@ -1,7 +1,7 @@
 ---
 type: source
 title: "Andrew Ng CS329Z Fireside Chat (Thai summary)"
-address: c-000003
+address: c-000020
 created: 2026-12-04
 updated: 2026-12-04
 tags:

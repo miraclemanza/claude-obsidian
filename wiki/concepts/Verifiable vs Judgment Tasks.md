@@ -1,7 +1,7 @@
 ---
 type: concept
 title: "Verifiable vs Judgment Tasks"
-address: c-000006
+address: c-000023
 created: 2026-12-04
 updated: 2026-12-04
 tags:

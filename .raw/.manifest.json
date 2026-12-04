@@ -27,10 +27,10 @@
   },
   "address_map": {
     "wiki/concepts/DragonScale Memory.md": "c-000001",
-    "wiki/sources/Andrew Ng CS329Z Fireside Chat (Thai summary).md": "c-000003",
-    "wiki/entities/Andrew Ng.md": "c-000004",
-    "wiki/concepts/Cognitive Offloading.md": "c-000005",
-    "wiki/concepts/Verifiable vs Judgment Tasks.md": "c-000006",
-    "wiki/concepts/Eval-Driven Agent Development.md": "c-000007"
+    "wiki/sources/Andrew Ng CS329Z Fireside Chat (Thai summary).md": "c-000020",
+    "wiki/entities/Andrew Ng.md": "c-000021",
+    "wiki/concepts/Cognitive Offloading.md": "c-000022",
+    "wiki/concepts/Verifiable vs Judgment Tasks.md": "c-000023",
+    "wiki/concepts/Eval-Driven Agent Development.md": "c-000024"
   }
 }

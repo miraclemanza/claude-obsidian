@@ -28,7 +28,7 @@ Parse recent entries: `grep "^## \[" wiki/log.md | head -10`
 ## [2026-12-04] ingest | Andrew Ng CS329Z Fireside Chat (Thai summary)
 - Source: `.raw/articles/andrew-ng-cs329z-fireside-chat-thai-summary-2026-12-04.md` (pasted by user; original URL and author not recorded)
 - Summary: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]
-- Pages created: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]] (c-000003), [[Andrew Ng]] (c-000004), [[Cognitive Offloading]] (c-000005), [[Verifiable vs Judgment Tasks]] (c-000006), [[Eval-Driven Agent Development]] (c-000007)
+- Pages created: [[Andrew Ng CS329Z Fireside Chat (Thai summary)]] (c-000020), [[Andrew Ng]] (c-000021), [[Cognitive Offloading]] (c-000022), [[Verifiable vs Judgment Tasks]] (c-000023), [[Eval-Driven Agent Development]] (c-000024)
 - Pages updated: [[index]], [[concepts/_index]], [[entities/_index]], [[sources/_index]], [[hot]]
 - Verification: the UPenn study was checked against PubMed (PMID 40560616, doi 10.1073/pnas.2422633122). The 17% figure is correct for the unguarded arm only; the guarded tutor arm largely mitigated the harm, which the summary omits. No other claim in the source was checked against the talk.
 - Contradictions: none with existing pages.
