@@ -23,7 +23,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-12-04 | Total pages: 39 | Sources ingested: 3
+Last updated: 2026-12-04 | Total pages: 68 | Sources ingested: 7
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -44,6 +44,11 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object, distinct from ephemeral chat turns (status: developing)
 - [[Source-First Synthesis]]: provenance discipline; raw sources stay immutable while the wiki layer is synthesized and cited (status: developing)
 - [[Query-Time Retrieval]]: wiki query path synthesizes with citations; complementary to Obsidian's in-vault search (status: developing)
+- [[Claude Code Projects]]: beta coordinator-plus-threads project model for Claude Code; components, setup, quota behaviour, limits (status: developing, single unverified source)
+- [[Cross-Model Review]]: producer model plus a different-vendor reviewer in a bounded loop; gate before paid, public or shared-knowledge steps (status: developing)
+- [[Agent Harness Token Overhead]]: per-request base payload that makes harness choice change cost for the same model (status: seed)
+- [[Prompt Cache TTL]]: provider prompt cache lifetime (subscription vs API vs sub-agent, as reported) and what invalidates it (status: seed)
+- [[Harness Memory]]: long-term memory layer for HarnessRouter agents; pluggable engines (Mem0, Graphiti, Hindsight, ReMe), shared across harnesses (status: developing)
 - [[Cognitive Offloading]]: handing the thinking to AI raises assisted performance and lowers unassisted performance; PNAS 2025 evidence verified (status: developing)
 - [[Verifiable vs Judgment Tasks]]: Andrew Ng's jagged-intelligence framing; AI improves fast where output is checkable, slowly where judgment is needed (status: developing)
 - [[Eval-Driven Agent Development]]: quick-and-dirty to 80%, then golden sets, evals and regression tests to reach production (status: developing)
@@ -59,7 +64,14 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[rvk7895-llm-knowledge-bases]] — 3-depth query system, Marp slides, parallel deep research (status: current)
 - [[kepano-obsidian-skills]] — official skills from Obsidian creator; defuddle, obsidian-bases (status: current)
 - [[Claudian-YishenTu]] — native Obsidian plugin embedding Claude Code; plan mode, @mention (status: current)
+- [[Orca]]: agent-session orchestrator with Terminal and Chat UI modes (status: seed)
+- [[OMP]]: Claude-compatible harness using OAuth; ToS claim unverified (status: seed)
 - [[Claude SEO]] — Tier 4 Claude Code skill for SEO analysis; 23 skills, 17 agents, 30 scripts at v1.9.0 (status: evergreen)
+- [[Claude Code]]: Anthropic's agentic coding tool; surfaces, session types, Remote Control (status: seed)
+- [[Boris Cherny]]: head of the Claude Code team per one source; attributed claims only (status: seed)
+- [[codex-plugin-cc]] — OpenAI's official Codex plugin for Claude Code; read-only review, adversarial review, optional review gate (status: current)
+- [[iampoom]] — Thai-language AI tips creator; author of the Claude/Codex cross-review video and post (status: current)
+- [[HarnessRouter]]: one API in front of Codex, Claude Code, Hermes and other agent harnesses; Apache-2.0 Community Edition (status: current)
 - [[Andrew Ng]]: founder of DeepLearning.AI, co-founder of Coursera; positions on AI and learning, agents, coding (status: seed)
 
 ---
@@ -67,6 +79,10 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 ## Sources
 
 - [[claude-obsidian-ecosystem-research]] — 2026-04-08 | web research across 16+ repos | 8 wiki pages created
+- [[claude-code-projects-guide]]: 2026-11-29 | Thai article on Claude Code Projects (beta) | 4 pages created
+- [[ai-cross-review-claude-codex]] — 2026-12-02 | YouTube Short + blog post (Thai) | 3 wiki pages created
+- [[orca-bots-token-savings]]: 2026-12-03 | Thai social post, harness token overhead and cache TTL | 4 pages created (confidence: low)
+- [[harness-memory-peesamac-post]]: 2026-12-04 | Thai social post cross-checked against official docs | 2 wiki pages created
 - [[Andrew Ng CS329Z Fireside Chat (Thai summary)]]: 2026-12-04 | Thai secondhand summary of a Stanford CS329Z talk | 5 wiki pages created
 
 ---
@@ -81,6 +97,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 
 - [[Wiki vs RAG]] — when to use a wiki knowledge base versus RAG; verdict: wiki wins at <1000 pages
 - [[claude-obsidian-ecosystem]] — feature matrix of 16+ Claude+Obsidian projects; where claude-obsidian wins and gaps
+- [[Claude Projects Across Surfaces]]: chat vs Cowork vs Claude Code Projects; coordinator model adds task decomposition and self-memory
 
 ---
 
