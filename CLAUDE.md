@@ -13,7 +13,8 @@ This vault demonstrates the LLM Wiki pattern — a persistent, compounding knowl
 ## Vault Structure
 
 ```
-.raw/           source documents — immutable, Claude reads but never modifies
+.raw/           source documents — immutable; third-party texts are committed only as
+                source cards (full text in private repo miraclemanza/claude-obsidian-raw)
 wiki/           Claude-generated knowledge base
 _templates/     Obsidian Templater templates
 _attachments/   images and PDFs referenced by wiki pages
