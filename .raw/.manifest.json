@@ -4,7 +4,7 @@
   "description": "Ingest delta tracker and address map for the claude-obsidian vault. Do not hand-edit; wiki-ingest maintains this.",
   "sources": {
     ".raw/articles/claude-code-projects-guide-2026-11-29.md": {
-      "hash": "aa1396e5e026c0c923753741b6ed0baa4ac2424d98919788c6795f3f6e0004ed",
+      "hash": "a9d0814071a49c8d39e918ec61342e48dcecc2c27f6e1a93e43cc6228b0533e4",
       "hash_algo": "sha256",
       "ingested_at": "2026-11-29",
       "pages_created": [
@@ -21,7 +21,9 @@
         "wiki/sources/_index.md",
         "wiki/concepts/_index.md",
         "wiki/entities/_index.md"
-      ]
+      ],
+      "full_text_sha256": "aa1396e5e026c0c923753741b6ed0baa4ac2424d98919788c6795f3f6e0004ed",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/claude-code-projects-guide-2026-11-29.md"
     }
   },
   "address_map": {
