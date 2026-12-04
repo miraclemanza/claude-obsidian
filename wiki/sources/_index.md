@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Sources Index"
-updated: 2026-04-07
+updated: 2026-12-02
 tags:
   - meta
   - index
@@ -24,12 +24,13 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ## Transcripts
 
+- [[ai-cross-review-claude-codex]] — 2026-12-02 | YouTube Short + blog post (Thai) by [[iampoom]] | Claude works, Codex reviews loop; see [[Cross-Model Review]]
 
 ---
 
 ## Articles
 
-<!-- Add article source pages here -->
+- [[claude-code-projects-guide]]: 2026-11-29 | Thai article on Claude Code Projects (beta) | 4 pages created | confidence medium, unverified against primary docs
 
 ---
 
