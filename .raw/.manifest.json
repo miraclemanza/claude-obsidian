@@ -89,7 +89,7 @@
       "full_text": "private:miraclemanza/claude-obsidian-raw/articles/orca-bots-token-savings-2026-12-03.md"
     },
     ".raw/articles/harness-memory-peesamac-post-2026-12-04.md": {
-      "hash": "c7cc5cbacd08e7bf030124919142256946f8d4f39aa6f052eafabccc7f5b80cf",
+      "hash": "39eed8b033fef720c723a088da92969cdf44470404bd5432be000b108d3e9707",
       "ingested_at": "2026-12-04",
       "pages_created": [
         "wiki/sources/harness-memory-peesamac-post.md",
@@ -103,7 +103,9 @@
         "wiki/entities/_index.md",
         "wiki/sources/_index.md",
         "wiki/concepts/_index.md"
-      ]
+      ],
+      "full_text_sha256": "c7cc5cbacd08e7bf030124919142256946f8d4f39aa6f052eafabccc7f5b80cf",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/harness-memory-peesamac-post-2026-12-04.md"
     }
   },
   "address_map": {

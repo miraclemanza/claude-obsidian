@@ -1,20 +1,22 @@
 ---
 source_url: unknown (Thai social media post, hashtag #peesamac; pasted by user)
 fetched: 2026-12-04
+card_type: source-card
+full_text: "private repo miraclemanza/claude-obsidian-raw, path articles/harness-memory-peesamac-post-2026-12-04.md"
+full_text_sha256: c7cc5cbacd08e7bf030124919142256946f8d4f39aa6f052eafabccc7f5b80cf
+full_text_lines: 20
+full_text_removed: 2026-12-04
 ---
 
-Harness Memory คือความจำระยะยาวสำหรับ AI agent ที่สร้างบน HarnessRouter จดไว้ใน Codex แล้วไปเปิด Claude Code session ใหม่ก็ยังจำได้ ขึ้น Product Hunt อันดับ 7 ของวันที่ 12 พ.ย.
+# Source card: Harness Memory / HarnessRouter (Thai social post, #peesamac)
 
-HarnessRouter เป็นตัวกลางที่ให้แอปของเราเรียกใช้ agent สำเร็จรูปอย่าง Codex, Claude Code, Hermes และอีกราว 30 ตัว ผ่าน API เดียว เปลี่ยนตัวได้ด้วยการแก้ค่าตั้งบรรทัดเดียว ตัวหลักมีรุ่น Community Edition เป็น open source สัญญาอนุญาต Apache 2.0 รันบนเครื่องเราเองได้
+> [!info] Full text kept private
+> The verbatim text of this source is someone else's work, so it is not stored in this public repo. It lives in the private repo `miraclemanza/claude-obsidian-raw` at `articles/harness-memory-peesamac-post-2026-12-04.md` (the `full_text_sha256` above identifies the exact copy that was ingested). To re-ingest, fetch that file into `.raw/articles/` locally and do not commit it here.
 
-ผู้ร่วมก่อตั้งเล่าในคอมเมนต์ว่า agent ที่ทีมสร้างลืมทุกอย่างตลอด ลืมว่าผู้ใช้บอกอะไรเมื่อวาน ยิ่งสลับจาก Claude Code ไป Hermes หรือจาก Pi ไป Codex ต้องต่อระบบความจำใหม่ทุกรอบ เลยทำให้ความจำเป็นส่วนหนึ่งของ agent ตั้งแต่แรก
+**Wiki summary:** [[harness-memory-peesamac-post]]
 
-วิธีทำงานคือตอนสร้าง agent ระบบจะเลือกเครื่องมือความจำที่เหมาะกับงานให้ พร้อมบอกเหตุผล มีให้เลือก Mem0, Graphiti, Hindsight, ReMe หรือเอาของเราเองมาใส่ agent บางแบบอย่างตัวแปลภาษาจะไม่ได้ความจำเลยเพราะไม่จำเป็น ทุกครั้งที่เริ่มคุย agent จะดึงเฉพาะเรื่องที่เกี่ยวข้องขึ้นมาใช้
+## Short attributed quote
 
-ผมไล่อ่านคอมเมนต์ใน Product Hunt ทีมตอบละเอียดหลายข้อ ความจำเปิดดูได้ในแท็บ Data เห็นทุกรายการว่าใครเป็นคนจด แก้หรือลบได้ กฎของทีมอย่าง "ใช้ pnpm ไม่ใช้ npm" ตั้งเป็นคำสั่งถาวรได้ ทุก agent จะได้รับทุกครั้ง และคนเท่านั้นที่ตั้งได้ agent แก้เองไม่ได้ ส่วนถ้า Claude Code กับ Codex จดข้อมูลขัดกัน ระบบเก็บไว้ทั้งสองแบบพร้อมป้ายว่าใครจด แล้วให้เราเลือกเอง
-
-ข้อควรรู้ ความจำยังไม่หมดอายุตามเวลา และถ้าไฟล์หรือฟังก์ชันที่จดไว้ถูกลบไปแล้ว ความจำยังไม่รู้ตัว ทีมบอกว่ากำลังทำระบบซิงก์กับต้นทางอยู่ ราคาแบบคลาวด์มีแพ็กฟรี แพ็ก Developer เดือนละ 20 ดอลลาร์ ค่าความจำยังเป็นราคาเบต้าคิดตามขนาดข้อมูลรายชั่วโมง ตัวเลขทั้งหมดนี้มาจากหน้าราคาของเขา
-
-ผมว่าตัวนี้ตอบโจทย์คนที่สลับใช้ coding agent หลายตัวแล้วเหนื่อยกับการเล่าบริบทใหม่ทุกรอบ ทีมที่กำลังทำแอปที่มี agent ข้างในลองดูครับ
-
-#peesamac #HarnessRouter #AIagents #ClaudeCode #OpenSource
+> Harness Memory คือความจำระยะยาวสำหรับ AI agent ที่สร้างบน HarnessRouter
+>
+> — #peesamac post, author handle not recorded
