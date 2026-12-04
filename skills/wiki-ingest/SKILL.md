@@ -175,8 +175,31 @@ Do not silently overwrite old claims. Flag and let the user decide.
 
 ---
 
+## Third-Party Text: Source Cards, Not Verbatim Copies
+
+This repo is public (a public fork, so it cannot be made private). Do not commit the verbatim text of someone else's work (articles, blog posts, social posts, transcripts, pasted text) to `.raw/`.
+
+For every source not written by the vault owner:
+
+1. Read the full text as usual and ingest from it. Wiki pages are your own summaries; quote at most one or two short sentences, with attribution.
+2. Save the full text to the private repo `miraclemanza/claude-obsidian-raw` at `articles/[same filename]` (attach it to the session first). If that repo is not reachable, save it under the project files instead and say so.
+3. Commit only a **source card** at `.raw/articles/[same filename]` in this repo. Keep the original frontmatter (`source_url`, `author`, `fetched`, ...) and add:
+   ```yaml
+   card_type: source-card
+   full_text: "private repo miraclemanza/claude-obsidian-raw, path articles/[filename]"
+   full_text_sha256: [sha256 of the full text]
+   full_text_lines: [line count]
+   ```
+   Body: a one-line pointer to the private copy, a link to the `wiki/sources/` page, and one short attributed quote.
+4. In `.raw/.manifest.json`, `hash` is the hash of the card; also record `full_text_sha256` and `full_text`.
+
+The vault owner's own notes and research can stay verbatim in `.raw/`.
+
+---
+
 ## What Not to Do
 
+- **Do not commit verbatim third-party text.** Use a source card (see above).
 - **Source files under `.raw/` are immutable.** Do not modify the files that users drop there (articles, transcripts, images). The `.raw/.manifest.json` delta tracker and its `address_map` (DragonScale Mechanism 2) are the only files under `.raw/` that `wiki-ingest` itself maintains. Treat every other file under `.raw/` as read-only source content.
 - Do not create duplicate pages. Always check the index and search before creating.
 - Do not skip the log entry. Every ingest must be recorded.
