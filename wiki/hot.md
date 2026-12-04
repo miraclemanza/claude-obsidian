@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-12-03T00:00:00
+updated: 2026-12-04T11:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-04: Ingested a Thai social post on [[Harness Memory]] (long-term memory for [[HarnessRouter]] agents) and checked it against the vendor's product page, docs, pricing page, GitHub README and Product Hunt. Mechanism and engine list confirmed. Pricing claim contradicted (docs: 0.0019 USD per memory operation, storage included). Rank and comment-derived gaps unverified. It serves agents hosted inside HarnessRouter, not a standalone local CLI; this vault remains the cross-agent memory for local sessions. No live trial yet (needs Docker + provider key on the user's machine).
 
 2026-12-03: Ingested a pasted Thai social post on Orca, harness token overhead and prompt cache TTL. Source `[[orca-bots-token-savings]]` (confidence: low, single anonymous author, one benchmark run, ToS claims unverified). New pages: `[[Agent Harness Token Overhead]]`, `[[Prompt Cache TTL]]`, `[[Orca]]`, `[[OMP]]` (addresses c-000012 to c-000016, counter now 17). Reported figures: first request 28.9K (Orca Chat UI) vs 70.7K (Claude Desktop); cost $0.96 vs $1.45; cache lifetime 60 min subscription, 5 min API key or sub-agent. Not verified against Anthropic docs. Branch `claude/orca-bots-token-savings-8avmam`.
 

@@ -24,7 +24,7 @@ related:
 
 # Wiki Index
 
-Last updated: 2026-12-03 | Total pages: 48 | Sources ingested: 5
+Last updated: 2026-12-04 | Total pages: 51 | Sources ingested: 6
 
 Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
 
@@ -49,6 +49,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Cross-Model Review]]: producer model plus a different-vendor reviewer in a bounded loop; gate before paid, public or shared-knowledge steps (status: developing)
 - [[Agent Harness Token Overhead]]: per-request base payload that makes harness choice change cost for the same model (status: seed)
 - [[Prompt Cache TTL]]: provider prompt cache lifetime (subscription vs API vs sub-agent, as reported) and what invalidates it (status: seed)
+- [[Harness Memory]]: long-term memory layer for HarnessRouter agents; pluggable engines (Mem0, Graphiti, Hindsight, ReMe), shared across harnesses (status: developing)
 
 ---
 
@@ -68,6 +69,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[Boris Cherny]]: head of the Claude Code team per one source; attributed claims only (status: seed)
 - [[codex-plugin-cc]] — OpenAI's official Codex plugin for Claude Code; read-only review, adversarial review, optional review gate (status: current)
 - [[iampoom]] — Thai-language AI tips creator; author of the Claude/Codex cross-review video and post (status: current)
+- [[HarnessRouter]]: one API in front of Codex, Claude Code, Hermes and other agent harnesses; Apache-2.0 Community Edition (status: current)
 
 ---
 
@@ -77,6 +79,7 @@ Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[
 - [[claude-code-projects-guide]]: 2026-11-29 | Thai article on Claude Code Projects (beta) | 4 pages created
 - [[ai-cross-review-claude-codex]] — 2026-12-02 | YouTube Short + blog post (Thai) | 3 wiki pages created
 - [[orca-bots-token-savings]]: 2026-12-03 | Thai social post, harness token overhead and cache TTL | 4 pages created (confidence: low)
+- [[harness-memory-peesamac-post]]: 2026-12-04 | Thai social post cross-checked against official docs | 2 wiki pages created
 
 ---
 
