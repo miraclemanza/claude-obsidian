@@ -3,126 +3,23 @@ source_type: social post (Thai)
 source_url: ""
 author: unknown (byline not included in the pasted text)
 fetched: 2026-12-03
-note: Pasted verbatim by the vault owner in a Claude Code session. Original publication date and platform not stated in the paste. Immutable source; do not edit.
+card_type: source-card
+full_text: "private repo miraclemanza/claude-obsidian-raw, path articles/orca-bots-token-savings-2026-12-03.md"
+full_text_sha256: e55f095240548ff78af0f5bd626b2dc31ba4fe65139a6c168ddee304f97bbcb7
+full_text_lines: 128
+full_text_removed: 2026-12-04
+original_note: Pasted verbatim by the vault owner in a Claude Code session. Original publication date and platform not stated in the paste. Immutable source; do not edit.
 ---
 
-โพสนี้มาแชร์ต่อเรื่องการใช้ Orca, Bots และการประหยัด Token ที่ผมทำอยู่ในปัจจุบันครับ
-.
-อย่างแรกเลย ขอโฟกัสไปที่ Orca ก่อน
-.
-ต้องเล่าก่อนว่าช่วงแรกที่เลือก Orca มาใช้งาน ก็เพราะว่าต้องการ Orchestrator หรือตัวจัดการ Agents หลายๆ Session แบบควบรวมจากที่เดียว​ สามารถรีโมทมาใช้งานจากแอปบนมือถือได้แบบสะดวกๆ
-.
-ก็สมใจอยากมากๆ แต่สิ่งที่ได้มาเรียนรู้เพิ่มเติมจาก Orca ก็คือ จริงๆแล้วมันทำงานเป็น Orchestrator กึ่ง Harness ด้วยนี่หว่า
-.
-แต่ก่อนเวลาเราใช้ herdr แล้วจะรีโมทจากที่อื่นเข้ามา เราทำทุกอย่างด้วย Terminal (TUI) ซึ่งถามว่าดีมั้ย ถ้าเป็นคำตอบสมัยต้นปี กลางปี ผมก็จะตอบว่า TUI ดีที่สุด เช่น Claude Code ที่ใช้ผ่าน Terminal (CLI) คือดีกว่าใช้ Claude Desktop มากๆ แต่หลายๆคน แม้แต่ผมเอง บางอารมณ์ก็อยากใช้ UI ในแบบที่มันง่ายกว่า Terminal บางงานเลยเลือกหยิบ Claude Desktop มาใช้บ้าง เพราะยังไง UI แบบการคุยไปมา Chat เนี่ย มันคุยกับมนุษย์ง่ายสุดละ
-.
-แต่พอมาใช้ Orca ก็ได้สังเกตเห็นว่า แรกๆ Orca มันก็เป็นแค่ตัวจัดการ Terminal ธรรมดาๆนี่ล่ะ แต่ช่วงหลังรุกตลาดโดยการเพิ่ม Chat UI เข้ามาแทน Terminal (น่าจะเพราะ T3 Code แย่งผู้ใช้จาก Orca ไปได้มากเพราะ T3 Code เน้น Chat UI)
-.
-แล้วตอนนี้คือ Chat UI ของ Orca ทำมาลงตัวมากๆ นับเฉพาะ Chat UI คือไม่แพ้ T3 Code แล้ว
-.
-ที่สำคัญคือ ผมเข้าใจผิดมาก่อนหน้านี้ว่า Chat UI มันเป็นแค่การเอา Interface แบบพูดคุยมาครอบ Terminal อีกที อารมณ์แบบเอา Terminal มาจัดเรียงใหม่ให้หน้าตาเหมือน Chat ซึ่ง Chat UI แรกๆของ Orca มันเป็นแบบนั้นล่ะ แต่ตอนหลังคือยกชุดใหญ่ใหม่หมดเลย
-.
-เช่น Claude Code เนี่ย ถ้าเรียกใช้แบบ Terminal บน Orca ก็คือมันจะแค่เปิด Session ของ Claude Code CLI (TUI) ขึ้นมา แต่ถ้าเป็นการเปิด Chat UI ขึ้นมา ตอนนี้ Orca จะทำตัวเองเป็นเหมือน Harness ตัวเล็กๆที่จะไปเรียกใช้ Agents SDK เพื่อใช้โควต้าเดียวกับ Claude Subscription ของเราได้
-.
-ตรงนี้ถ้าไปตีความว่าผิดมั้ย ถ้าจาก ToS ของทาง Anthropic เอง ถ้าเป็นการใช้งานส่วนตัว ผมคิดว่าไม่ได้ผิดอะไร เพราะการใช้งาน Claude ผ่าน Agents SDK เนี่ย ตัวที่ครอบมันอย่าง Orca จะไม่สามารถไปเปลี่ยนลูปการทำงานของ Harness จาก Agents SDK ได้
-.
-ใช่แล้วครับ Agents SDK เองมันมี Harness Loop ในตัว เครื่องมือที่ครอบมันอยู่เลยไปแก้ไขการทำงานของ Agents SDK ไม่ได้
-.
-ที่น่าสนใจคือสิ่งที่ Orca ได้ประโยชน์ และใช้ประโยชน์จากจุดนี้ มันมีเรื่องที่ว่า Orca มีการปรับแต่งพวก System Prompt กับ Parameters บางอย่างได้ เพื่อให้ Agents SDK สามารถทำงานได้ตามที่ต้องการมากขึ้น เดี๋ยวผมจะขยายความจุดนี้ต่อในส่วนต่อไปเรื่องการประหยัด Token นะครับ
-.
-มาถึงจุดนี้ก็ต้องบอกว่า เครื่องมือทุกตัวที่มันเชื่อมกับ Claude Subscription เนี่ย มันไม่ได้ทำงานอยู่บน Agents SDK ทุกตัวนะครับ เช่น OMP เนี่ย เชื่อมกับ OAuth Claude Subscription ได้เหมือนกัน แต่ OMP ต้องการไปเปลี่ยนการทำงานภายใน Harness ให้เป็นไปแบบที่ตัวเองต้องการครับ OMP เลยเลือกที่จะแอบไปเอา OAuth Token ออกมา แล้วปลอมตัวเองว่าเป็น Claude Code ในตอนที่ทำการเรียกใช้โมเดลจาก Anthropic
-.
-OMP เลยถือว่าทำผิดกฎไปเต็มๆ แต่ผมก็ใช้ OMP + Claude Subscription มาเป็นปีๆแล้วก็ไม่เจอแบนใดๆนะครับ อาจจะเป็นเพราะผมเป็นโรคจิต คอยอัปเดท OMP ตลอด เพื่อให้การปลอมตัวมันทันสมัยตลอดหรือเปล่าไม่รู้
-.
-เอาเป็นว่า เวลาเราอยากลดความเสี่ยงจากการโดนแบนจาก Claude ก็ให้เราลองไปศึกษาดูนะครับว่า Harness ที่ใช้ มันเชื่อมต่อกับ Claude ด้วยท่าไหน ถ้า Agents SDK ผมว่าสบายใจได้ระดับนึง แต่ถ้าเอา OAuth Token ไปปลอมตัว แบบนี้เสี่ยงเลยครับ
-.
-ทีนี้ถามว่าแล้ว​ Orca ดียังไง?
-.
-ผมทำการทดสอบแบบง่ายๆ โดยการเอา Prompt เดียวกัน 9 ชุด มารันกับ Harness แต่ละตัวแบบต่อเนื่องในสภาพแวดล้อมที่ผมทำงานอยู่ เรียงตามนี้ครับ
-.
-- Claude Desktop
-- Claude Code CLI (TUI / Terminal)
-- Orca Terminal
-- Orca Chat UI
-.
-โดยผมจะสร้างตัว Proxy กลางขึ้นมาเพื่อไปดักทุกอย่างที่แต่ละตัวส่งไปที่ Claude แล้วเอามาวิเคราะห์หลังจากจบครับ
-.
-ผลที่ได้มีตามนี้ครับ
-.
-ขนาดของ Request แรกที่ Orca Chat UI ส่งไปให้ Claude ทำงาน มีขนาดเล็กสุด
-Orca Chat UI : 28.9K
-Orca Terminal: 38.3K
-Claude Code CLI (TUI): 45.7K
-Claude Desktop: 70.7K
-.
-และชนาดของ Request สุดท้าย (Prompt ที่ 10)  ตัว Orca Chat UI ก็มีขนาดเล็กสุด เช่นกัน
-Orca Chat UI: 45.5K
-Orca Terminal: 53.5K
-Claude Code CLI (TUI): 60.1K
-Claude Desktop: 88.2K
-.
-ต้นทุนในการจบงาน Orca Chat UI ก็ถูกที่สุด
-Orca Chat UI: $0.96
-Orca Terminal: $1.12
-Claude Code CLI (TUI): $1.31
-Claude Desktop: $1.45
-.
-จากข้อมูลตรงนี้ จะเห็นว่า โมเดลเดียวกันแท้ๆ (Opus 5.5 Medium) แต่การเลือกใช้ Harness มีผลต่อต้นทุนมากๆ
-.
-และ Orca Chat UI มาวินแบบสบายๆมากๆ
-.
-และนี่เป็นเหตุผลว่าทำไมตอนนี้ผมเปลี่ยนมาใช้ Orca เป็นตัวหลัก และแทบไม่ได้ใช้ Claude Code CLI (Terminal) อีกเลย
-.
-แล้วทำไม Orca มันประหยัดกว่า Harness ที่ Anthropic ทำเองล่ะ?
-.
-ก็เพราะ Anthropic ต้องการให้เราเสพติดความง่ายเนี่ยล่ะครับ โดยไม่สนว่าเป็นการใช้ Token ที่มีประสิทธิภาพจริงๆมั้ย มันเลยยัดทุกเครื่องมือที่หลายๆครั้งเราก็ไม่ได้ต้องการใช้มาด้วยในทุกๆ Request เช่น
-.
-- SendFeedbackTool ขนาด 1.9K (Orca ตัดออกโดยอัตโนมัติ)
-- Artifact Tools ตัวเป้ง ขนาด 7.7-12.1K
-- Next Prompt Suggestions ขนาด ~13-14% ของ Session
-- ฯลฯ
-.
-Artifact Tools = เอาไว้รับคำสั่งเพื่อสร้าง Claude Artifact ถ้าปิดไป Claude จะไม่รู้จัก Artifact
-New Prompt Suggestion = เอาไว้ให้ Claude ประมวลผลเพื่อแนะนำ Prompt ถัดไป ที่เราเห็นเป็นตัวเทาๆ ที่กดลูกศรขวาไปต่อได้น่ะ
-.
-ก็ต้องบอกตรงๆว่าหลายๆคน โดยเฉพาะคนที่เขียนโค้ดเนี่ย แทบไม่ได้ใช้ Artifact กับ Prompt Suggestion เลยนะ 5555
-.
-ที่สำคัญคือ Orca เองก็มีระบบ Orca Artifact ที่ภาพรวมใช้ Token น้อยกว่า Claude Artifact ผมเลยเลือกปิด Claude Artifact แทบตลอดเวลาเลย
-.
-มาถึงตรงนี้ ถ้าอยากประหยัด Token แบบมีนัยสำคัญ ได้คืนมาแน่ๆ ราวๆ 10-30% แล้วแต่สถานการณ์ ก็ปิดทั้ง 2 ตัวนี้ไปเลย โดยเฉพาะ Prompt Suggestion (ถ้าไม่ได้ใช้)
-.
-และจริงๆแล้วตัว Claude Code เอง ทั้ง Claude Desktop และ Claude Code CLI (Terminal) เนี่ย มันก็ปิดพวกนี้ได้ เพื่อประหยัด Token เหมือนกันนะครับ เพียงแต่ว่า Claude Desktop เนี่ย ปิดไปก็ยังใหญ่เบิ้มอยู่ดี ไม่รอด ส่วน Claude Code CLI ถ้าปิดไป แล้วบางทีเราต้องการสร้าง Artifact มันก็จะกลายเป็นต้องเปิดๆปิดๆ และพอเปิดๆปิดๆ Cache Hit จะตกทันที เพราะ System Prompt มันเปลี่ยนไปนะครับ ผมเลยเลือกใช้ Orca Chat ไปยาวๆ โดยปล่อยให้ Claude Code CLI เป็นไปตามค่าตั้งต้นจาก Anthropic ไปเลย
-.
-จริงๆ แค่นี้ก็น่าจะประหยัด Token Claude กันไปได้ระดับนึงละ แต่ถ้าต้องการรีดอีก ก็คงต้องแนะนำเรื่องของการออกแบบ Workflow การทำงานให้มี Roundtrip น้อยที่สุดครับ เพื่อจะได้ไม่เกิด Duplicated Context ขึ้นในกระบวนการทำงานต่างๆ ตรงนี้ก็ต้องบอกว่าเกี่ยวข้องโดยตรงกับเรื่องการออกแบบโครงสร้าง Bots, Agents เลย
-.
-ทุกๆ Roundtrip หรือการส่งต่องานที่เกิดขึ้นใน Workflow มีภาษีที่ต้องจ่ายเสมอ และเราต้องจ่ายเป็น Token นี่ล่ะครับ เพราะฉนั้น ถ้าอยากสเกล Workflow ของเราให้มันไปทำงานเยอะๆยาวๆได้จริงๆ ไม่ได้เอาแค่ความเท่ ก็ต้องออกแบบให้เกิด Roundtrip ให้น้อยที่สุดครับ
-.
-ที่สำคัญต่อมาก็คือเรื่องที่เราไม่ค่อยใส่ใจกันอย่าง Cache Hit ครับ
-.
-จริงๆการทำงานของ AI พวกนี้ ถ้าอัตราการเรียกใช้ Cache มันสูง เราจะประหยัดไปได้เยอะมาก แต่รู้หรือไม่ว่า...
-.
-เวลาเราเรียกใช้งานโมเดลพวกนี้ ต่างที่ ต่างเวลา มันแตกต่างกันนะครับ
-.
-ถ้าเราใช้ Claude Subscription ระยะเวลาในการเก็บ Cache จะเป็น 60 นาที
-ถ้าเราใช้ API key ระยะเวลาในการเก็บ Cache จะเป็น 5 นาที
-และไม่ว่าจะแบบไหน ถ้าเป็นการสั่งให้ Sub-agent แยกไปทำงาน ระยะเวลาในการเก็บ Cache จะเป็น 5 นาที เช่นกัน
-.
-หมายความว่า...
-.
-ถ้าเราใช้ Claude Subscription แล้วเรา Prompt สั่งงานแรกไป แล้วเราเล่นเกมรอเพลินๆ พอมันทำงานเสร็จ เรายังเล่นเกมอยู่ หลังจากมันทำงานเสร็จแล้ว 60 นาที แล้วเราค่อยไปสั่งงานต่อ Cache Hit จะเป็นศูนย์นะครับ
-.
-เช่นเดียวกัน การสั่งงานผ่าน API key หรือ Sub-agent ก็เป็นแบบเดียวกัน แต่ค่าตั้งต้นจะเป็น 5 นาทีเท่านั้น ไอ้แสรด!
-.
-ใครใช้ API key หรือ Sub-agent เยอะๆ ก็ระวังเรื่องนี้กันไว้ด้วยครับ
-.
-ข่าวดีก็คือค่าพวกนี้มันอนุญาตให้เราปรับได้ครับ มันร้ายมั้ยล่ะ ไม่ยอมตั้งค่าให้เรานานๆตั้งแต่ต้น! 555555555
-.
-และแน่นอน จะ Cache Hit ได้สูงๆ เราต้องออกแบบ Workflow ให้ดีๆ ให้มันทำงานต่อเนื่องแบบไหลลื่นภายใต้กรอบเวลาที่มันกำหนดไว้ครับ
-.
-จบครับ ไม่ได้อ่านแล้วเรียบเรียงใหม่ หมดเวลาเขียนโพสแล้วครับ ต้องไปสั่งงานต่อก่อน Cache หายครับ 555555
-.
-อ้าววววว ลืมพูดเรื่อง OMP เลย ทิ้งท้ายไว้นะครับ อยากบอกว่า OMP คนทำฉลาดมากนะ ที่เค้าทำผิด ToS ของ Anthropic ก็เพื่อให้ Cache Hit Rate สูง และประหยัด Token ไปได้ในตัว แต่มันเป็นการแก้ไขการทำงานของ Harness Loop มันเลยผิด ToS ครับ ไว้มีเวลาจะมาสาธยายเรื่องนี้ให้ฟังครับ
-.
-ปล. หวังว่าคงมีประโยชน์ไม่มากก็น้อยนะครับ บัยยยยยยยย
-.
-ปล2. ใครอยากได้รายงานแบบเต็มของการทดสอบเปรียบเทียบครั้งนี้ พิมพ์ "ขอแบบเต็ม" ไว้ได้เลยครับ เดี๋ยวมีเวลาแล้วจะอัปขึ้นให้
+# Source card: Orca, Bots และการประหยัด Token (Thai social post)
+
+> [!info] Full text kept private
+> The verbatim text of this source is someone else's work, so it is not stored in this public repo. It lives in the private repo `miraclemanza/claude-obsidian-raw` at `articles/orca-bots-token-savings-2026-12-03.md` (the `full_text_sha256` above identifies the exact copy that was ingested). To re-ingest, fetch that file into `.raw/articles/` locally and do not commit it here.
+
+**Wiki summary:** [[orca-bots-token-savings]]
+
+## Short attributed quote
+
+> จริงๆแล้วมันทำงานเป็น Orchestrator กึ่ง Harness ด้วยนี่หว่า
+>
+> — author not recorded (Thai social post pasted by the vault owner)
