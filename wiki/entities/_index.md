@@ -1,7 +1,8 @@
 ---
 type: meta
 title: "Entities Index"
-updated: 2026-04-07
+updated: 2026-12-02
+updated: 2026-12-03
 tags:
   - meta
   - index
@@ -25,6 +26,8 @@ All entity pages — people, organizations, products, and tools.
 ## People
 
 - [[Andrej Karpathy]] — AI researcher, educator; originated the LLM Wiki pattern
+- [[Boris Cherny]]: head of the Claude Code team per one source; attributed claims only (seed)
+- [[iampoom]] — Thai-language AI tips creator (YouTube + blog); author of the Claude/Codex cross-review source
 
 ---
 
@@ -35,6 +38,11 @@ All entity pages — people, organizations, products, and tools.
 ---
 
 ## Products & Tools
+
+- [[Claude Code]]: Anthropic's agentic coding tool; surfaces, session types, Remote Control (seed)
+- [[codex-plugin-cc]] — OpenAI's official Codex plugin for Claude Code: read-only review, adversarial review, rescue, optional review gate
+- [[Orca]]: agent-session orchestrator with Terminal and Chat UI (Agents SDK) modes (seed)
+- [[OMP]]: alternative Claude-compatible harness using OAuth; ToS claim unverified (seed)
 
 <!-- Add tool and product pages here -->
 
