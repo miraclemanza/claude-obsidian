@@ -107,3 +107,8 @@ _attachments/
 .vault-meta/.tiling.lock
 .vault-meta/tiling-cache.json
 .vault-meta/tiling-cache.*.tmp
+
+# Verbatim copies of third-party posts/articles ingested into the wiki.
+# This repo is public: keep the originals local (or in a private store);
+# only the wiki summaries under wiki/ are committed.
+.raw/articles/
