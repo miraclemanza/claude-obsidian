@@ -4,7 +4,7 @@
   "description": "Ingest delta tracker and address map for the claude-obsidian vault. Do not hand-edit; wiki-ingest maintains this.",
   "sources": {
     ".raw/articles/orca-bots-token-savings-2026-12-03.md": {
-      "hash": "e55f095240548ff78af0f5bd626b2dc31ba4fe65139a6c168ddee304f97bbcb7",
+      "hash": "43a3593157063b7a054470223abd24ce79f950974a38720eaeda82b6ddb43d88",
       "ingested_at": "2026-12-03",
       "pages_created": [
         "wiki/sources/orca-bots-token-savings.md",
@@ -20,7 +20,9 @@
         "wiki/concepts/_index.md",
         "wiki/entities/_index.md",
         "wiki/sources/_index.md"
-      ]
+      ],
+      "full_text_sha256": "e55f095240548ff78af0f5bd626b2dc31ba4fe65139a6c168ddee304f97bbcb7",
+      "full_text": "private:miraclemanza/claude-obsidian-raw/articles/orca-bots-token-savings-2026-12-03.md"
     }
   },
   "address_map": {
