@@ -1,7 +1,8 @@
 ---
 type: meta
 title: "Concepts Index"
-updated: 2026-04-07
+updated: 2026-12-02
+updated: 2026-12-03
 tags:
   - meta
   - index
@@ -37,6 +38,15 @@ All concept pages — ideas, patterns, and frameworks extracted from sources.
 - [[Persistent Wiki Artifact]]: durable Markdown page as the LLM's memory object (developing)
 - [[Source-First Synthesis]]: provenance discipline for LLM wiki layers (developing)
 - [[Query-Time Retrieval]]: query synthesis with citations, complementary to Obsidian search (developing)
+- [[Claude Code Projects]]: beta coordinator-plus-threads project model for Claude Code; components, setup, quota, limits (developing, single unverified source)
+- [[Cross-Model Review]]: producer model plus a different-vendor reviewer in a bounded loop; gate before paid, public or shared-knowledge steps (developing)
+
+---
+
+## AI Tooling
+
+- [[Agent Harness Token Overhead]]: fixed per-request payload that makes the same model cost different amounts across harnesses (seed, single low-confidence source)
+- [[Prompt Cache TTL]]: provider-side prompt cache lifetime and what breaks it (seed, values unverified)
 
 ---
 
