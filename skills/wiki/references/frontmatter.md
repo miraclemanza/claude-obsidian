@@ -50,6 +50,18 @@ key_claims:
   - "Second key claim"
 ```
 
+When `source_type: paper`, also add (see `skills/wiki-ingest/references/paper.md`):
+
+```yaml
+journal: ""
+doi: ""                 # as printed in the source; leave empty if absent, never guess
+pmid: ""
+arxiv_id: ""
+study_design: ""        # e.g. RCT, cohort, case series, systematic review
+input_scope: full-text  # full-text | abstract-only | partial
+reading_tier: B         # A | B | C, set from wiki/meta/research-memory.md
+```
+
 ### entity
 
 ```yaml

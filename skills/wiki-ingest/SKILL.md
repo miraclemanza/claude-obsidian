@@ -122,6 +122,18 @@ Steps:
 
 ---
 
+## Paper Ingest
+
+Trigger: the source is a research paper (journal article, preprint, conference paper). Applies on top of **Single Source Ingest**; read `references/paper.md` for the full rules.
+
+1. **Research memory.** Read `wiki/meta/research-memory.md` if it exists and set `reading_tier` (A / B / C). Never edit that page during ingest.
+2. **Identity guard.** Record `doi` / `pmid` / `arxiv_id` as printed in the source. Search `wiki/sources/` for the same identifier before creating a page. A match means re-ingest: update that page. A filename clash with a different paper gets an identifier suffix, never an overwrite.
+3. **Input scope.** Set `input_scope` to `full-text`, `abstract-only`, or `partial`. Without full text: list claims without grading them, replace the appraisal with a "To verify from full text" checklist, set `confidence: low`.
+4. **Claim audit.** Use `_templates/paper.md`. One row per author claim: claim, design and analysis behind it, exact evidence location, verdict.
+5. **Protected notes.** End the page with the `USER-NOTES` block. On any rewrite, carry the existing block over byte for byte and confirm with `./scripts/user-notes.sh verify <old-copy> <page>`.
+
+---
+
 ## Batch Ingest
 
 Trigger: user drops multiple files or says "ingest all of these."
@@ -181,6 +193,8 @@ Do not silently overwrite old claims. Flag and let the user decide.
 - Do not create duplicate pages. Always check the index and search before creating.
 - Do not skip the log entry. Every ingest must be recorded.
 - Do not skip the hot cache update. It is what keeps future sessions fast.
+- Do not touch text between `<!-- USER-NOTES-START -->` and `<!-- USER-NOTES-END -->` on any page. It is the user's own writing and survives every re-ingest unchanged.
+- Do not edit `wiki/meta/research-memory.md` unless the user asks.
 
 ---
 

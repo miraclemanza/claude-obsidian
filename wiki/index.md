@@ -25,7 +25,7 @@ related:
 
 Last updated: 2026-04-15 | Total pages: 34 | Sources ingested: 2
 
-Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[Wiki Map]] | [[getting-started]]
+Navigation: [[overview]] | [[log]] | [[hot]] | [[dashboard]] | [[research-memory]] | [[Wiki Map]] | [[getting-started]]
 
 ---
 

@@ -2,6 +2,16 @@
 
 All notable changes to claude-obsidian. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Added (paper ingest)
+
+- `wiki-ingest` Paper Ingest section and `skills/wiki-ingest/references/paper.md`: research-memory reading tiers, DOI / PMID / arXiv identity guard, `input_scope` (abstract-only pages carry claims without appraisal), claim audit table.
+- Protected `USER-NOTES` block on paper pages; `scripts/user-notes.sh` (`extract`, `verify`) and `tests/test_user_notes.sh` (12 tests); `make test-user-notes`.
+- `_templates/paper.md` and `wiki/meta/research-memory.md` (blank template, owner-edited).
+- `wiki-lint` check 11: notes block integrity, duplicate identifiers, scope/confidence mismatch on paper pages.
+- Design adapted from research-lets-go (MIT); see `ATTRIBUTION.md`. No code copied.
+
 ## [1.6.0] - 2026-04-24
 
 ### Added (DragonScale Mechanism 4, opt-in)
