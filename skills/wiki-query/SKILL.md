@@ -1,7 +1,7 @@
 ---
 name: wiki-query
 description: "Answer questions using the Obsidian wiki vault. Reads hot cache first, then index, then relevant pages. Synthesizes answers with citations. Files good answers back as wiki pages. Supports quick, standard, and deep modes. Triggers on: what do you know about, query:, what is, explain, summarize, find in wiki, search the wiki, based on the wiki, wiki query quick, wiki query deep."
-allowed-tools: Read Write Edit Glob Grep
+allowed-tools: Read Write Edit Glob Grep Bash
 ---
 
 # wiki-query: Query the Wiki
@@ -150,9 +150,17 @@ status: developing
 ---
 ```
 
-`sources:` lists pages in `wiki/sources/`. If no source page covers the topic, list the wiki pages the answer came from.
+`sources:` lists pages in `wiki/sources/`. If no source page covers the topic, list the content pages (concept, entity, comparison) the answer came from. `hot.md`, `index.md` and `log.md` never go in `sources:`.
 
 Then write the answer as the page body. Include citations. Link every mentioned concept or entity.
+
+**Address.** If `scripts/allocate-address.sh` and `.vault-meta/` both exist, the new question page needs an address, the same as pages created by `wiki-ingest`:
+
+1. Before writing the page, run `./scripts/allocate-address.sh` from the vault root. It prints the address, for example `c-000042`.
+2. Put `address: c-000042` in the page's frontmatter, after `title:`.
+3. Add `"wiki/questions/<file name>.md": "c-000042"` to `address_map` in `.raw/.manifest.json`.
+
+Bash is for this script only. Do not write to `.vault-meta/address-counter.txt` yourself. If the script or `.vault-meta/` is missing, file the page without an address.
 
 After filing, add an entry to `wiki/index.md` under Questions and add a new entry at the top of `wiki/log.md`.
 
