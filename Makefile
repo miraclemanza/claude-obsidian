@@ -1,7 +1,7 @@
 # claude-obsidian Makefile
 # Test runner entry points for DragonScale and vault tooling.
 
-.PHONY: test test-address test-tiling test-boundary setup-dragonscale clean-test-state help
+.PHONY: test test-address test-tiling test-boundary test-user-notes setup-dragonscale clean-test-state help
 
 help:
 	@echo "claude-obsidian developer targets:"
@@ -9,10 +9,11 @@ help:
 	@echo "  make test-address     scripts/allocate-address.sh tests (shell)"
 	@echo "  make test-tiling      scripts/tiling-check.py tests (python, no ollama required)"
 	@echo "  make test-boundary    scripts/boundary-score.py tests (python, no prereqs)"
+	@echo "  make test-user-notes  scripts/user-notes.sh tests (shell)"
 	@echo "  make setup-dragonscale Run bin/setup-dragonscale.sh against this vault"
 	@echo "  make clean-test-state Remove runtime lockfiles and tiling cache"
 
-test: test-address test-tiling test-boundary
+test: test-address test-tiling test-boundary test-user-notes
 	@echo ""
 	@echo "All tests passed."
 
@@ -27,6 +28,10 @@ test-tiling:
 test-boundary:
 	@echo "=== test_boundary_score.py ==="
 	@python3 tests/test_boundary_score.py
+
+test-user-notes:
+	@echo "=== test_user_notes.sh ==="
+	@bash tests/test_user_notes.sh
 
 setup-dragonscale:
 	@bash bin/setup-dragonscale.sh

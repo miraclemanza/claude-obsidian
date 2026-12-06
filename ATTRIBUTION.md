@@ -12,6 +12,15 @@ claude-obsidian is an original work. The following third-party patterns, tools, 
 
 ---
 
+## research-lets-go
+
+**Author:** Xinhui-Luo
+**Source:** https://github.com/Xinhui-Luo/research-lets-go
+**License:** MIT
+**Use:** The paper-ingest guards (protected user-notes block, research-memory page, identifier-based collision check, abstract-only scope) follow design ideas described in that project's README. claude-obsidian's implementation is independent; no code or content was copied.
+
+---
+
 ## ITS CSS Snippets
 
 **Author:** SlRvb

@@ -27,6 +27,7 @@ Work through these in order:
 8. **Stale index entries**. Items in `wiki/index.md` pointing to renamed or deleted pages.
 9. **Address validity** (DragonScale Mechanism 2). For every page that has an `address:` frontmatter field, validate the format. See the **Address Validation** section below.
 10. **Semantic tiling** (DragonScale Mechanism 3, opt-in). Flag candidate duplicate pages (across all scanned types, not just concepts) via embedding cosine similarity. See the **Semantic Tiling** section below.
+11. **Paper pages**. For every page with `source_type: paper`: flag a missing or malformed `USER-NOTES` block (`./scripts/user-notes.sh extract <page>` exits 3 when malformed, prints nothing when missing), flag two pages sharing the same `doi`, `pmid`, or `arxiv_id`, and flag any page with `input_scope` other than `full-text` whose `confidence` is not `low`. Report only; never repair a notes block automatically.
 
 ---
 
