@@ -158,9 +158,8 @@ Then write the answer as the page body. Include citations. Link every mentioned 
 
 1. Before writing the page, run `./scripts/allocate-address.sh` from the vault root. It prints the address, for example `c-000042`.
 2. Put `address: c-000042` in the page's frontmatter, after `title:`.
-3. Add `"wiki/questions/<file name>.md": "c-000042"` to `address_map` in `.raw/.manifest.json`.
 
-Bash is for this script only. Do not write to `.vault-meta/address-counter.txt` yourself. If the script or `.vault-meta/` is missing, file the page without an address.
+Do not write to `.vault-meta/address-counter.txt` yourself, and do not edit `.raw/.manifest.json`: its `address_map` belongs to `wiki-ingest`. If the script or `.vault-meta/` is missing, file the page without an address.
 
 After filing, add an entry to `wiki/index.md` under Questions and add a new entry at the top of `wiki/log.md`.
 
