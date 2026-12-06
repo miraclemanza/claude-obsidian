@@ -14,7 +14,7 @@ The wiki has already done the synthesis work. Read strategically, answer precise
 
 Three depths. Choose based on the question complexity.
 
-**No flag given?** Start with Quick steps 1-2 (`hot.md`, then `index.md`). If those two files answer every part of the question, reply and stop. If any part is unanswered, continue straight into the Standard workflow without asking. Only an explicit `query quick:` stops at the cache.
+**No flag given?** Start with Quick steps 1-2 (`hot.md`, then `index.md`). If those two files answer every part of the question, reply and stop, with no filing offer. If any part is unanswered, continue straight into the Standard workflow without asking. Only an explicit `query quick:` stops at the cache.
 
 | Mode | Trigger | Reads | Token cost | Best for |
 |------|---------|-------|------------|---------|

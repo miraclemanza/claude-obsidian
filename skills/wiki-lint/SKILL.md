@@ -11,9 +11,9 @@ description: >
 
 Run lint after every 10-15 ingests, or weekly. Output a lint report to `wiki/meta/lint-report-YYYY-MM-DD.md`.
 
-A lint run is read-only except for one file: the report. Writing the report is not a fix and needs no permission. Every other change (editing a page, adding a link, creating a stub) is a fix: show the report first, ask, and wait for the answer.
+A lint run writes the report, and it creates the dashboard or the canvas map when that file does not exist yet. Those writes are not fixes and need no permission. Every other change (editing a page, adding a link, creating a stub) is a fix: show the report first, ask, and wait for the answer.
 
-Every run covers all 10 checks below. A check that cannot be completed is still listed in the report, as `skipped` with the reason. The Dataview dashboard and the canvas map are created only if the file does not exist yet; an existing `dashboard.md` or `overview.canvas` is left unchanged unless the user asks for an update.
+Every run covers all 10 checks below. A check that cannot be completed is still listed in the report, as `skipped` with the reason. An existing `dashboard.md` or `overview.canvas` is left unchanged unless the user asks for an update.
 
 ---
 
@@ -129,7 +129,7 @@ During lint, flag pages that violate the style guide:
 
 ## Dataview Dashboard
 
-Create or update `wiki/meta/dashboard.md` with these queries:
+If `wiki/meta/dashboard.md` does not exist, create it with these queries:
 
 ````markdown
 ---
@@ -164,7 +164,7 @@ LIST FROM "wiki/questions" WHERE answer_quality = "draft" SORT created DESC
 
 ## Canvas Map
 
-Create or update `wiki/meta/overview.canvas` for a visual domain map:
+If `wiki/meta/overview.canvas` does not exist, create it for a visual domain map:
 
 ```json
 {

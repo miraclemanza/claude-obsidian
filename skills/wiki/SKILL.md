@@ -119,7 +119,7 @@ Steps:
 
 1. If the user has not said what the vault is for, ask: "What is this vault for?" (one question, then proceed). If they already said it, do not ask.
 2. Determine the wiki mode. Read `references/modes.md` and pick the best fit of the 6 options for that purpose.
-3. Create full folder structure under `wiki/` based on the mode. `index.md`, `log.md`, `hot.md`, and `overview.md` always go directly in `wiki/`, wherever the folder maps in `modes.md` show them (`_meta/index.md`, `_meta/hot-cache.md`): the other skills and the hooks read `wiki/hot.md` and `wiki/index.md`.
+3. Create full folder structure under `wiki/` based on the mode. `index.md`, `log.md`, `hot.md`, and `overview.md` always go directly in `wiki/`. Some folder maps in `modes.md` show them as `_meta/index.md` or `_meta/hot-cache.md`; do not create `_meta/` for them. The other skills and the hooks read `wiki/hot.md` and `wiki/index.md`.
 4. Create domain pages + `_index.md` sub-indexes.
 5. Create `wiki/index.md`, `wiki/log.md`, `wiki/hot.md`, `wiki/overview.md`.
 6. Create `_templates/` files for each note type.
