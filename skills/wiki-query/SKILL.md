@@ -150,9 +150,11 @@ status: developing
 ---
 ```
 
+`sources:` lists pages in `wiki/sources/`. If no source page covers the topic, list the wiki pages the answer came from.
+
 Then write the answer as the page body. Include citations. Link every mentioned concept or entity.
 
-After filing, add an entry to `wiki/index.md` under Questions and append to `wiki/log.md`.
+After filing, add an entry to `wiki/index.md` under Questions and add a new entry at the top of `wiki/log.md`.
 
 ---
 
