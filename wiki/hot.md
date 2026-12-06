@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-04-24T13:10:00
+updated: 2026-11-29T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,8 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-11-29: Ingested a pasted Thai article on Claude Code Projects (beta, opened 2026-09-17 per the article). New pages: [[claude-code-projects-guide]] (source, confidence medium), [[Claude Code Projects]] (concept), [[Claude Projects Across Surfaces]] (comparison), [[Claude Code]] and [[Boris Cherny]] (seed entities). Addresses c-000003 to c-000007 allocated; counter now 8. All facts unverified against Anthropic docs (single secondary source). No instruction accompanied the paste, so ingest was assumed. Work is on branch `claude/code-projects-guide-5aewyt`.
 
 2026-04-24 (late night): v1.6.0 public release notes shipped. `docs/releases/v1.6.0.md` (Karpathy-style, 346 lines) establishes the release-notes convention. Three original SVGs at `wiki/meta/dragonscale-{mechanism-overview,6-test-flow,frontier-graph}.svg` carry the visual load; Wikipedia dragon curve referenced by text link only (no binary vendoring). R4 codex verifier ACCEPT WITH FIXES, 3 wording fixes applied. User runs `gh release create v1.6.0 --notes-file docs/releases/v1.6.0.md` when ready. Commits `85515bb` (docs), plus wiki/meta/ auto-commits for SVGs.
 

@@ -29,7 +29,7 @@ All source pages — summaries of ingested documents, transcripts, articles, and
 
 ## Articles
 
-<!-- Add article source pages here -->
+- [[claude-code-projects-guide]]: 2026-11-29 | Thai article on Claude Code Projects (beta) | 4 pages created | confidence medium, unverified against primary docs
 
 ---
 
