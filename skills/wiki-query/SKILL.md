@@ -1,7 +1,7 @@
 ---
 name: wiki-query
 description: "Answer questions using the Obsidian wiki vault. Reads hot cache first, then index, then relevant pages. Synthesizes answers with citations. Files good answers back as wiki pages. Supports quick, standard, and deep modes. Triggers on: what do you know about, query:, what is, explain, summarize, find in wiki, search the wiki, based on the wiki, wiki query quick, wiki query deep."
-allowed-tools: Read Glob Grep
+allowed-tools: Read Write Edit Glob Grep Bash
 ---
 
 # wiki-query: Query the Wiki
@@ -13,6 +13,8 @@ The wiki has already done the synthesis work. Read strategically, answer precise
 ## Query Modes
 
 Three depths. Choose based on the question complexity.
+
+**No flag given?** Start with Quick steps 1-2 (`hot.md`, then `index.md`). If those two files answer every part of the question, reply and stop, with no filing offer. If any part is unanswered, continue straight into the Standard workflow without asking. Only an explicit `query quick:` stops at the cache.
 
 | Mode | Trigger | Reads | Token cost | Best for |
 |------|---------|-------|------------|---------|
@@ -26,12 +28,12 @@ Three depths. Choose based on the question complexity.
 
 Use when the answer is likely in the hot cache or index summary.
 
-1. Read `wiki/hot.md`. If it answers the question, respond immediately.
+1. Read `wiki/hot.md`. If it answers every part of the question, respond immediately. A partial answer does not count: go to step 2.
 2. If not, read `wiki/index.md`. Scan descriptions for the answer.
 3. If found in index summary, respond and do not open any pages.
-4. If not found, say "Not in quick cache. Run as standard query?"
+4. If not found and the user wrote `query quick:`, say "Not in quick cache. Run as standard query?" If there was no flag, continue with the Standard workflow.
 
-Do not open individual wiki pages in quick mode.
+Do not open individual wiki pages in quick mode. Do not offer to file a quick answer.
 
 ---
 
@@ -148,9 +150,18 @@ status: developing
 ---
 ```
 
+`sources:` lists pages in `wiki/sources/`. If no source page covers the topic, list the content pages (concept, entity, comparison) the answer came from. `hot.md`, `index.md` and `log.md` never go in `sources:`.
+
 Then write the answer as the page body. Include citations. Link every mentioned concept or entity.
 
-After filing, add an entry to `wiki/index.md` under Questions and append to `wiki/log.md`.
+**Address.** If `scripts/allocate-address.sh` and `.vault-meta/` both exist, the new question page needs an address, the same as pages created by `wiki-ingest`:
+
+1. Before writing the page, run `./scripts/allocate-address.sh` from the vault root. It prints the address, for example `c-000042`.
+2. Put `address: c-000042` in the page's frontmatter, after `title:`.
+
+Do not write to `.vault-meta/address-counter.txt` yourself, and do not edit `.raw/.manifest.json`: its `address_map` belongs to `wiki-ingest`. If the script or `.vault-meta/` is missing, file the page without an address.
+
+After filing, add an entry to `wiki/index.md` under Questions and add a new entry at the top of `wiki/log.md`.
 
 ---
 
@@ -161,4 +172,5 @@ If the question cannot be answered from the wiki:
 1. Say clearly: "I don't have enough in the wiki to answer this well."
 2. Identify the specific gap: "I have nothing on [subtopic]."
 3. Suggest: "Want to find a source on this? I can help you search or process one."
-4. Do not fabricate. Do not answer from training data if the question is about the specific domain in this wiki.
+4. Do not fabricate. If no wiki page covers the topic, do not fill the answer in from training data, even for general questions about Obsidian or tools the wiki mentions in passing. You may name where the user can look (an official site) without stating facts from memory.
+5. Do not file a gap as a question page. Nothing is written for an unanswered question.

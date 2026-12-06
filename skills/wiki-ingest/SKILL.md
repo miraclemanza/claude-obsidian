@@ -5,7 +5,7 @@ description: "Ingest sources into the Obsidian wiki vault. Reads a source, extra
 
 # wiki-ingest: Source Ingestion
 
-Read the source. Write the wiki. Cross-reference everything. A single source typically touches 8-15 wiki pages.
+Read the source. Write the wiki. Cross-reference everything. A single source typically creates or edits 8-15 wiki files (new pages plus index, sub-indexes, log, hot cache).
 
 **Syntax standard**: Write all Obsidian Markdown using proper Obsidian Flavored Markdown. Wikilinks as `[[Note Name]]`, callouts as `> [!type] Title`, embeds as `![[file]]`, properties as YAML frontmatter. If the kepano/obsidian-skills plugin is installed, prefer its canonical obsidian-markdown skill for Obsidian syntax reference. Otherwise, follow the guidance in this skill.
 
@@ -35,7 +35,7 @@ Before ingesting any file, check `.raw/.manifest.json` to avoid re-processing un
 ```
 
 **Before ingesting a file:**
-1. Compute a hash: `md5sum [file] | cut -d' ' -f1` (or `sha256sum` on Linux).
+1. Compute the MD5 hash: `md5sum [file] | cut -d' ' -f1` (macOS: `md5 -q [file]`). The manifest stores MD5 only. A SHA-256 value never matches an existing entry and causes a false re-ingest.
 2. Check if the path exists in `.manifest.json` with the same hash.
 3. If hash matches, skip. Report: "Already ingested (unchanged). Use `force` to re-ingest."
 4. If missing or hash differs, proceed with ingest.
@@ -102,13 +102,13 @@ Steps:
 
 1. **Read** the source completely. Do not skim.
 2. **Discuss** key takeaways with the user. Ask: "What should I emphasize? How granular?" Skip this if the user says "just ingest it."
-3. **Create** source summary in `wiki/sources/`. Use the source frontmatter schema from `references/frontmatter.md`. Assign an address per the **Address Assignment** section below.
+3. **Create** source summary in `wiki/sources/`. Use the source frontmatter schema in `../wiki/references/frontmatter.md` (relative to this file: it lives in the `wiki` skill, not in this folder). If you cannot open it, copy the frontmatter fields of an existing page in `wiki/sources/`. Assign an address per the **Address Assignment** section below.
 4. **Create or update** entity pages for every person, org, product, and repo mentioned. One page per entity. Assign addresses to new entity pages.
 5. **Create or update** concept pages for significant ideas and frameworks. Assign addresses to new concept pages.
-6. **Update** relevant domain page(s) and their `_index.md` sub-indexes.
+6. **Update** the `_index.md` sub-index of every folder you added a page to, and the relevant domain page(s). If the vault has no domain pages, update the sub-indexes only.
 7. **Update** `wiki/overview.md` if the big picture changed.
 8. **Update** `wiki/index.md`. Add entries for all new pages.
-9. **Update** `wiki/hot.md` with this ingest's context.
+9. **Overwrite** `wiki/hot.md` with the Write tool: keep its frontmatter, replace the whole body. The new body is under 500 words and covers this ingest plus the few still-active threads. Do not append to or patch the old body; older entries already live in `wiki/log.md`.
 10. **Append** to `wiki/log.md` (new entries at the TOP):
     ```markdown
     ## [YYYY-MM-DD] ingest | Source Title
@@ -144,7 +144,7 @@ Token budget matters. Follow these rules during ingest:
 
 - Read `wiki/hot.md` first. If it contains the relevant context, don't re-read full pages.
 - Read `wiki/index.md` to find existing pages before creating new ones.
-- Read only 3-5 existing pages per ingest. If you need 10+, you are reading too broadly.
+- Read only 3-5 existing content pages per ingest (not counting `hot.md`, `index.md`, and the `_index.md` files you edit). This limit is about reading, not about how many files you write. If you need 10+, you are reading too broadly.
 - Use PATCH for surgical edits. Never re-read an entire file just to update one field.
 - Keep wiki pages short. 100-300 lines max. If a page grows beyond 300 lines, split it.
 - Use search (`/search/simple/`) to find specific content without reading full pages.
@@ -180,7 +180,7 @@ Do not silently overwrite old claims. Flag and let the user decide.
 - **Source files under `.raw/` are immutable.** Do not modify the files that users drop there (articles, transcripts, images). The `.raw/.manifest.json` delta tracker and its `address_map` (DragonScale Mechanism 2) are the only files under `.raw/` that `wiki-ingest` itself maintains. Treat every other file under `.raw/` as read-only source content.
 - Do not create duplicate pages. Always check the index and search before creating.
 - Do not skip the log entry. Every ingest must be recorded.
-- Do not skip the hot cache update. It is what keeps future sessions fast.
+- Do not skip the hot cache update. It is what keeps future sessions fast. It is a full overwrite under 500 words, not an edit (step 9).
 
 ---
 
