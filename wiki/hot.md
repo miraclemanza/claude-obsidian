@@ -1,7 +1,7 @@
 ---
 type: meta
 title: "Hot Cache"
-updated: 2026-04-24T13:10:00
+updated: 2026-12-04T00:00:00
 tags:
   - meta
   - hot-cache
@@ -19,6 +19,16 @@ related:
 Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Last Updated
+
+2026-12-04: Ingested [[Andrew Ng CS329Z Fireside Chat (Thai summary)]], the first non-plugin topic in this vault (AI use, learning, agents). Five pages created: source, [[Andrew Ng]], [[Cognitive Offloading]], [[Verifiable vs Judgment Tasks]], [[Eval-Driven Agent Development]]. Source is a secondhand Thai summary (confidence medium); only the UPenn study was verified (Bastani et al., PNAS 2025, PMID 40560616): +48% practice and -17% exam for unguarded GPT Base, harm largely mitigated in the guarded GPT Tutor arm. Address counter now at 22 (c-000017 to c-000021 assigned).
+
+2026-12-04: Ingested a Thai social post on [[Harness Memory]] (long-term memory for [[HarnessRouter]] agents) and checked it against the vendor's product page, docs, pricing page, GitHub README and Product Hunt. Mechanism and engine list confirmed. Pricing claim contradicted (docs: 0.0019 USD per memory operation, storage included). Rank and comment-derived gaps unverified. It serves agents hosted inside HarnessRouter, not a standalone local CLI; this vault remains the cross-agent memory for local sessions. No live trial yet (needs Docker + provider key on the user's machine).
+
+2026-12-03: Ingested a pasted Thai social post on Orca, harness token overhead and prompt cache TTL. Source `[[orca-bots-token-savings]]` (confidence: low, single anonymous author, one benchmark run, ToS claims unverified). New pages: `[[Agent Harness Token Overhead]]`, `[[Prompt Cache TTL]]`, `[[Orca]]`, `[[OMP]]` (addresses c-000012 to c-000016, counter now 17). Reported figures: first request 28.9K (Orca Chat UI) vs 70.7K (Claude Desktop); cost $0.96 vs $1.45; cache lifetime 60 min subscription, 5 min API key or sub-agent. Not verified against Anthropic docs. Branch `claude/orca-bots-token-savings-8avmam`.
+
+2026-12-02: Ingested a Thai YouTube Short plus its blog post by iampoom on cross-model review (Claude produces, Codex reviews read-only, one re-check, human decides only what remains). New pages: [[ai-cross-review-claude-codex]] (source, c-000008), [[Cross-Model Review]] (concept, c-000009), [[codex-plugin-cc]] (entity, c-000010), [[iampoom]] (entity, c-000011). Caveats filed: evidence is anecdotal, the two cited arXiv papers are unverified here. Open idea, not implemented: optional cross-model review step in wiki-ingest and wiki-lint.
+
+2026-11-29: Ingested a pasted Thai article on Claude Code Projects (beta, opened 2026-09-17 per the article). New pages: [[claude-code-projects-guide]] (source, confidence medium), [[Claude Code Projects]] (concept), [[Claude Projects Across Surfaces]] (comparison), [[Claude Code]] and [[Boris Cherny]] (seed entities). Addresses c-000003 to c-000007 allocated; counter now 8. All facts unverified against Anthropic docs (single secondary source). No instruction accompanied the paste, so ingest was assumed. Work is on branch `claude/code-projects-guide-5aewyt`.
 
 2026-04-24 (late night): v1.6.0 public release notes shipped. `docs/releases/v1.6.0.md` (Karpathy-style, 346 lines) establishes the release-notes convention. Three original SVGs at `wiki/meta/dragonscale-{mechanism-overview,6-test-flow,frontier-graph}.svg` carry the visual load; Wikipedia dragon curve referenced by text link only (no binary vendoring). R4 codex verifier ACCEPT WITH FIXES, 3 wording fixes applied. User runs `gh release create v1.6.0 --notes-file docs/releases/v1.6.0.md` when ready. Commits `85515bb` (docs), plus wiki/meta/ auto-commits for SVGs.
 
@@ -71,6 +81,7 @@ Navigation: [[index]] | [[log]] | [[overview]]
 
 ## Active Threads
 
+- Orca/harness-cost source is seed-level. To firm up: read Anthropic docs on prompt caching TTL and the Agents SDK / ToS, then reconcile with [[Prompt Cache TTL]] and [[OMP]]. Author's unpublished full report may add numbers.
 - DragonScale Mechanism 4 shipped in Phase 4 as an opt-in Topic Selection mode in `skills/autoresearch/`. All four DragonScale mechanisms are now shipped and feature-gated.
 - v1.6.0 not yet pushed to GitHub (local commits only, no git tag created). User controls push and tag timing.
 - CLAUDE.md has one pre-existing uncommitted change ("Release Blog Post" section) that predates this session.
