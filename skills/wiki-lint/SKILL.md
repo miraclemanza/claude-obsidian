@@ -9,13 +9,19 @@ description: >
 
 # wiki-lint: Wiki Health Check
 
-Run lint after every 10-15 ingests, or weekly. Ask before auto-fixing anything. Output a lint report to `wiki/meta/lint-report-YYYY-MM-DD.md`.
+Run lint after every 10-15 ingests, or weekly. Output a lint report to `wiki/meta/lint-report-YYYY-MM-DD.md`.
+
+A lint run is read-only except for one file: the report. Writing the report is not a fix and needs no permission. Every other change (editing a page, adding a link, creating a stub) is a fix: show the report first, ask, and wait for the answer.
+
+Every run covers all 10 checks below. A check that cannot be completed is still listed in the report, as `skipped` with the reason. The Dataview dashboard and the canvas map are created only if the file does not exist yet; an existing `dashboard.md` or `overview.canvas` is left unchanged unless the user asks for an update.
 
 ---
 
 ## Lint Checks
 
-Work through these in order:
+Work through these in order. Checks 1, 2, 6, 7, 8 are mechanical: build the link graph and frontmatter table once with a script, do not eyeball them. Checks 3, 4, 5 need the page bodies read.
+
+Scope for checks 1-8: every `.md` under `wiki/`. Wikilinks inside code blocks are not links. A link with a folder path (`[[concepts/_index]]`) resolves by path. Exempt from the orphan check only: `index.md`, `log.md`, `hot.md`, `overview.md`, `getting-started.md`, every `_index.md`, and everything under `wiki/meta/` and `wiki/folds/`.
 
 1. **Orphan pages**. Wiki pages with no inbound wikilinks. They exist but nothing points to them.
 2. **Dead links**. Wikilinks that reference a page that does not exist.
@@ -52,6 +58,22 @@ status: developing
 - Auto-fixed: N
 - Needs review: N
 
+## Checks Run
+| # | Check | Status | Findings |
+|---|-------|--------|----------|
+| 1 | Orphan pages | run | N |
+| 2 | Dead links | run | N |
+| 3 | Stale claims | run | N |
+| 4 | Missing pages | run | N |
+| 5 | Missing cross-references | run | N |
+| 6 | Frontmatter gaps | run | N |
+| 7 | Empty sections | run | N |
+| 8 | Stale index entries | run | N |
+| 9 | Address validity | run / skipped: DragonScale not enabled | N |
+| 10 | Semantic tiling | run / skipped: reason and exit code | N |
+
+Status is `run`, or `skipped: <reason>`. All 10 rows appear in every report.
+
 ## Orphan Pages
 - [[Page Name]]: no inbound links. Suggest: link from [[Related Page]] or delete.
 
@@ -69,6 +91,12 @@ status: developing
 
 ## Cross-Reference Gaps
 - [[Entity Name]] mentioned in [[Page A]] without a wikilink.
+
+## Empty Sections
+- [[Page Name]]: heading "X" has no content.
+
+## Stale Index Entries
+- `wiki/index.md` lists [[Deleted Page]], which does not exist.
 ```
 
 ---

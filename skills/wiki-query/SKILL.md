@@ -14,6 +14,8 @@ The wiki has already done the synthesis work. Read strategically, answer precise
 
 Three depths. Choose based on the question complexity.
 
+**No flag given?** Start with Quick steps 1-2 (`hot.md`, then `index.md`). If those two files answer every part of the question, reply and stop. If any part is unanswered, continue straight into the Standard workflow without asking. Only an explicit `query quick:` stops at the cache.
+
 | Mode | Trigger | Reads | Token cost | Best for |
 |------|---------|-------|------------|---------|
 | **Quick** | `query quick: ...` or simple factual Q | hot.md + index.md only | ~1,500 | "What is X?", date lookups, quick facts |
@@ -26,12 +28,12 @@ Three depths. Choose based on the question complexity.
 
 Use when the answer is likely in the hot cache or index summary.
 
-1. Read `wiki/hot.md`. If it answers the question, respond immediately.
+1. Read `wiki/hot.md`. If it answers every part of the question, respond immediately. A partial answer does not count: go to step 2.
 2. If not, read `wiki/index.md`. Scan descriptions for the answer.
 3. If found in index summary, respond and do not open any pages.
-4. If not found, say "Not in quick cache. Run as standard query?"
+4. If not found and the user wrote `query quick:`, say "Not in quick cache. Run as standard query?" If there was no flag, continue with the Standard workflow.
 
-Do not open individual wiki pages in quick mode.
+Do not open individual wiki pages in quick mode. Do not offer to file a quick answer.
 
 ---
 
@@ -161,4 +163,5 @@ If the question cannot be answered from the wiki:
 1. Say clearly: "I don't have enough in the wiki to answer this well."
 2. Identify the specific gap: "I have nothing on [subtopic]."
 3. Suggest: "Want to find a source on this? I can help you search or process one."
-4. Do not fabricate. Do not answer from training data if the question is about the specific domain in this wiki.
+4. Do not fabricate. If no wiki page covers the topic, do not fill the answer in from training data, even for general questions about Obsidian or tools the wiki mentions in passing. You may name where the user can look (an official site) without stating facts from memory.
+5. Do not file a gap as a question page. Nothing is written for an unanswered question.
